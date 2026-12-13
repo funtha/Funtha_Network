@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "tag": "v1.2.6",
-  "version": "1.2.6",
-  "releaseUrl": "https://github.com/funtha/BinderGTAV/releases/tag/v1.2.6",
-  "publishedAt": "2026-12-12T13:25:55Z",
-  "name": "Binder 1.2.6",
-  "body": "Binder 1.2.6 — Updates & Fixes\r\n\r\nFixed installer and reinstallation issues.\r\n\r\n* Improved the uninstaller process and completion handling.\r\n* Added optional startup with Windows.\r\n* Added the ability to launch Binder together with a selected application.\r\n* Binder automatically minimizes to the system tray after detecting GTA V.\r\n* Hotkeys remain active while Binder is minimized.\r\n* Improved startup settings and background behavior.\r\n* Prevented unnecessary CMD windows from appearing during startup operations.\r\n* Improved overall stability and reliability.\r\n\r\nThank you for using BinderGTAV — Funtha.",
+  "tag": "v1.2.7",
+  "version": "1.2.7",
+  "releaseUrl": "https://github.com/funtha/BinderGTAV/releases/tag/v1.2.7",
+  "publishedAt": "2026-12-13T23:33:02Z",
+  "name": "Binder 1.2.7",
+  "body": "Fix and correcting mistakes",
   "assets": {
     "setup": {
       "file": "Binder-Windows-x64-Setup.exe",
-      "url": "https://github.com/funtha/BinderGTAV/releases/download/v1.2.6/Binder-Windows-x64-Setup.exe",
-      "size": 3553049,
-      "sha256": "428b296a48da207736ab403329c993e67bf9cf7020b42090a18791135f18171c"
+      "url": "https://github.com/funtha/BinderGTAV/releases/download/v1.2.7/Binder-Windows-x64-Setup.exe",
+      "size": 3487822,
+      "sha256": "97dc9311ed51d2935f2d218fd451ccd3118bc9607c11e0ddd41e2607c5745534"
     },
     "inAppUpdate": {
       "file": "Binder-Windows-x64-Update.exe",
-      "url": "https://github.com/funtha/BinderGTAV/releases/download/v1.2.6/Binder-Windows-x64-Update.exe",
-      "size": 13489152,
-      "sha256": "bb4e1a255002932a4ab87b6c4bb78fcbb7406b1b80e4a502d5866aa76a968b52"
+      "url": "https://github.com/funtha/BinderGTAV/releases/download/v1.2.7/Binder-Windows-x64-Update.exe",
+      "size": 12992000,
+      "sha256": "e86a085bcde422054708d1e443c3bcf455d1a0d27d3b8b1111c37571746376eb"
     },
     "releaseManifest": {
       "file": "RELEASE-MANIFEST.json",
-      "url": "https://github.com/funtha/BinderGTAV/releases/download/v1.2.6/RELEASE-MANIFEST.json",
+      "url": "https://github.com/funtha/BinderGTAV/releases/download/v1.2.7/RELEASE-MANIFEST.json",
       "size": 361,
-      "sha256": "34dcbbe212d29ba99149f938c164fc5394520eeb9ac0a7f0de9a66c0a25be8bc"
+      "sha256": "bd6136380395e0c15aeb107bf7fc20c6b0f367a19c3aaae19631b5095019a7cc"
     }
   }
 }

@@ -129,7 +129,7 @@ img, svg, video, canvas { max-width: 100%; }
 .install-existing b { color: #dceaf2; }
 
 /* FUNTHA Network platform branding and AI Helper project card. */
-.brand-funtha img{display:block;width:142px;height:auto;max-height:50px;aspect-ratio:8/3;object-fit:contain;border-radius:0;box-shadow:none}
+.brand-funtha img{width:142px;height:auto;max-height:50px;object-fit:contain;border-radius:0;box-shadow:none}
 .footer-brand img{width:122px;height:auto;max-height:42px}
 .language-brand-funtha img{width:150px;height:auto;max-height:56px;border-radius:0}
 .ai-helper-section{padding-top:12px}

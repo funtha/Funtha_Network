@@ -147,13 +147,26 @@
     if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(0)} KB`;
     return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
   }
+  // Binder releases stay configured through the BinderGTAV repository URL. GitHub may return the
+  // canonical Funtha_Network path after its repository rename; treat only those two known paths as the same release.
+  // Tag, filename, size and SHA-256 checks remain strict, and stable.json is not rewritten.
+  function normalizeTrustedReleaseUrl(value) {
+    let url;
+    try { url = new URL(value); } catch { return ''; }
+    if (url.protocol !== 'https:' || url.hostname !== 'github.com' || url.username || url.password || url.search || url.hash) return '';
+    const match = url.pathname.match(/^\/funtha\/(BinderGTAV|Funtha_Network)\/releases\/(download|tag)\/(v\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?)(?:\/([^/]+))?$/);
+    if (!match) return '';
+    const [, , action, tag, filename] = match;
+    if (action === 'tag' && filename) return '';
+    if (action === 'download' && !filename) return '';
+    return `https://github.com/funtha/BinderGTAV/releases/${action}/${tag}${filename ? `/${filename}` : ''}`;
+  }
   function channelAsset(value, expectedName, tag) {
     if (!value || value.file !== expectedName || !validDigest(value.sha256) || !Number.isSafeInteger(Number(value.size)) || Number(value.size) < 1) return null;
-    let url;
-    try { url = new URL(value.url); } catch { return null; }
-    const expectedPath = `/funtha/BinderGTAV/releases/download/${tag}/${expectedName}`;
-    if (url.protocol !== 'https:' || url.hostname !== 'github.com' || url.pathname !== expectedPath) return null;
-    return { file: value.file, url: url.href, size: Number(value.size), sha256: value.sha256.toLowerCase() };
+    const url = normalizeTrustedReleaseUrl(value.url);
+    const expectedUrl = normalizeTrustedReleaseUrl(`https://github.com/funtha/BinderGTAV/releases/download/${tag}/${expectedName}`);
+    if (!url || url !== expectedUrl) return null;
+    return { file: value.file, url: new URL(value.url).href, size: Number(value.size), sha256: value.sha256.toLowerCase() };
   }
   function validateStableManifest(manifest) {
     if (!manifest || manifest.schemaVersion !== 1 || manifest.channel !== 'stable') throw new Error('Stable update manifest has an unsupported schema or channel.');
@@ -168,7 +181,9 @@
     if (!setup || !update || !releaseManifest) throw new Error('Stable update manifest is missing a valid Setup, Update or release manifest asset.');
     let releaseUrl;
     try { releaseUrl = new URL(manifest.releaseUrl); } catch { throw new Error('Stable update manifest release URL is invalid.'); }
-    if (releaseUrl.protocol !== 'https:' || releaseUrl.hostname !== 'github.com' || releaseUrl.pathname !== `/funtha/BinderGTAV/releases/tag/${tag}`) throw new Error('Stable update manifest release URL is not trusted.');
+    const trustedReleaseUrl = normalizeTrustedReleaseUrl(releaseUrl.href);
+    const expectedReleaseUrl = normalizeTrustedReleaseUrl(`https://github.com/funtha/BinderGTAV/releases/tag/${tag}`);
+    if (!trustedReleaseUrl || trustedReleaseUrl !== expectedReleaseUrl) throw new Error('Stable update manifest release URL is not trusted.');
     return { version: manifestVersion, tag, releaseUrl: releaseUrl.href, setup, inAppUpdate: update, releaseManifest };
   }
   function setDigest(prefix, asset) {
@@ -186,7 +201,7 @@
     const apiSetup = findReleaseAsset(release.assets, config.installerAssetName);
     const apiUpdate = findReleaseAsset(release.assets, config.updateAssetName);
     const apiManifest = findReleaseAsset(release.assets, config.releaseManifestAssetName);
-    const compareAsset = (api, declared) => Boolean(api && api.browser_download_url && Number(api.size) === declared.size && String(api.digest || '').toLowerCase() === `sha256:${declared.sha256}` && api.browser_download_url === declared.url);
+    const compareAsset = (api, declared) => Boolean(api && api.browser_download_url && Number(api.size) === declared.size && String(api.digest || '').toLowerCase() === `sha256:${declared.sha256}` && normalizeTrustedReleaseUrl(api.browser_download_url) && normalizeTrustedReleaseUrl(api.browser_download_url) === normalizeTrustedReleaseUrl(declared.url));
     const setupValid = compareAsset(apiSetup, channel.setup);
     const updateValid = compareAsset(apiUpdate, channel.inAppUpdate);
     const manifestValid = compareAsset(apiManifest, channel.releaseManifest);

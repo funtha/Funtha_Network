@@ -21,6 +21,8 @@ assert.match(config, /stableManifestUrl:\s*"\.\/updates\/stable\.json"/);
 assert.match(js, /releases\/latest/);
 assert.match(js, /validateStableManifest/);
 assert.match(js, /compareAsset/);
+assert.match(js, /normalizeTrustedReleaseUrl/);
+assert.match(js, /Funtha_Network/);
 assert.match(js, /SHA-256/);
 assert.match(js, /refreshReleaseButton/);
 assert.match(html, /id="setupAssetStatus"/);
@@ -28,9 +30,11 @@ assert.match(html, /id="updateAssetStatus"/);
 assert.match(html, /id="manifestAssetStatus"/);
 assert.match(html, /id="setupDigest"/);
 assert.match(html, /id="updateDigest"/);
-assert.match(html, /rel="canonical" href="https:\/\/funtha\.github\.io\/BinderGTAV\/"/);
+assert.match(html, /rel="canonical" href="https:\/\/funtha\.github\.io\/Funtha_Network\/"/);
 assert.match(html, /application\/ld\+json/);
 assert.match(html, /FUNTHA Network/);
+assert.match(html, /src="\.\/assets\/funtha-wordmark\.png"/);
+assert.match(html, /href="\.\/assets\/funtha-mark\.png"/);
 assert.match(html, /id=\"ai-helper\"/);
 assert.match(html, /data-i18n=\"navAIHelper\"/);
 assert.match(js, /aiHelperCardText/);
@@ -57,7 +61,7 @@ for (const [key, file] of [['setup', 'Binder-Windows-x64-Setup.exe'], ['inAppUpd
   assert.ok(Number.isSafeInteger(asset.size) && asset.size > 0);
 }
 
-for (const file of ['assets/binder-logo.png', 'assets/funtha-wordmark.svg', 'assets/funtha-mark.png', 'assets/site.css', 'assets/site.js', '.nojekyll', 'robots.txt', 'sitemap.xml', '.github/workflows/publish-update-manifest.yml', 'updates/stable.json']) {
+for (const file of ['assets/binder-logo.png', 'assets/funtha-wordmark.svg', 'assets/funtha-mark.png', 'assets/funtha-wordmark.png', 'assets/site.css', 'assets/site.js', '.nojekyll', 'robots.txt', 'sitemap.xml', '.github/workflows/publish-update-manifest.yml', 'updates/stable.json']) {
   assert.ok(existsSync(join(root, file)), `Missing website asset: ${file}`);
 }
 assert.match(js, /applyLanguage\('en', false\)/);

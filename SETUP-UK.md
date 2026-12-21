@@ -2,13 +2,13 @@
 
 ## Публікація сайту
 
-1. Завантаж вміст цього архіву безпосередньо в корінь `funtha/BinderGTAV`. Не завантажуй сам ZIP і не розміщуй файли у вкладеній папці.
+1. Завантаж вміст цього архіву безпосередньо в корінь `funtha/Funtha_Network`. Не завантажуй сам ZIP і не розміщуй файли у вкладеній папці.
 2. Залиш без змін наявні файли каналу оновлень:
    - `.github/workflows/publish-update-manifest.yml`
    - `scripts/generate-update-manifest.mjs`
    - `updates/stable.json`
 3. У GitHub відкрий **Settings → Pages** і залиш **Deploy from a branch → main → /(root)**.
-4. Сайт буде доступний за адресою `https://funtha.github.io/BinderGTAV/`.
+4. Сайт буде доступний за адресою `https://funtha.github.io/Funtha_Network/`.
 
 ## Встановлення Binder
 
@@ -32,4 +32,4 @@
 
 Після публікації стабільного релізу workflow **Publish Binder stable update channel** оновлює `updates/stable.json`. За потреби запусти його вручну через **Actions → Publish Binder stable update channel → Run workflow**.
 
-**Не перейменовуй три файли релізу, не переміщуй маніфест і не змінюй адресу каналу оновлень** (`https://funtha.github.io/BinderGTAV/updates/stable.json`) без одночасного оновлення та тестування Binder.
+**Не перейменовуй три файли релізу, не переміщуй маніфест і не змінюй адресу каналу оновлень** (`https://funtha.github.io/Funtha_Network/updates/stable.json`) без одночасного оновлення та тестування Binder.

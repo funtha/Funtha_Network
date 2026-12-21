@@ -1,6 +1,6 @@
 BINDER — ПУБЛИКАЦИЯ САЙТА ЧЕРЕЗ GITHUB PAGES (ROOT)
 
-1. Загрузи содержимое архива прямо в корень репозитория funtha/BinderGTAV: index.html, site-config.js, assets/ и .nojekyll. Не загружай сам ZIP и не помещай файлы во вложенную папку.
+1. Загрузи содержимое архива прямо в корень репозитория funtha/Funtha_Network: index.html, site-config.js, assets/ и .nojekyll. Не загружай сам ZIP и не помещай файлы во вложенную папку.
 
 2. GitHub → Settings → Pages → Build and deployment:
    Source: Deploy from a branch
@@ -9,7 +9,7 @@ BINDER — ПУБЛИКАЦИЯ САЙТА ЧЕРЕЗ GITHUB PAGES (ROOT)
    Нажми Save.
 
 3. Сайт будет доступен по адресу:
-   https://funtha.github.io/BinderGTAV/
+   https://funtha.github.io/Funtha_Network/
 
 РЕЛИЗЫ И КАНАЛ ОБНОВЛЕНИЙ BINDER
 
@@ -32,7 +32,7 @@ BINDER — ПУБЛИКАЦИЯ САЙТА ЧЕРЕЗ GITHUB PAGES (ROOT)
 
 Установленная Binder 1.2 не знает новый формат stable.json. После публикации новой версии 1.2.2 скачай с сайта Binder-Windows-x64-Setup.exe и один раз установи поверх существующей Binder. Не удаляй старую программу вручную и заранее экспортируй резервную копию профилей. Идентификатор приложения и место хранения пользовательских данных в новой сборке остаются прежними. После этого встроенный обновлятор будет использовать новый канал.
 
-URL манифеста: https://funtha.github.io/BinderGTAV/updates/stable.json
+URL манифеста: https://funtha.github.io/Funtha_Network/updates/stable.json
 
 CMD ОКНО
 

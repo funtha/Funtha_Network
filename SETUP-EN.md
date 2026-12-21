@@ -2,13 +2,13 @@
 
 ## Publish the website
 
-1. Upload the contents of this archive directly to the root of `funtha/BinderGTAV`. Do not upload the ZIP itself or place the files in a nested folder.
+1. Upload the contents of this archive directly to the root of `funtha/Funtha_Network`. Do not upload the ZIP itself or place the files in a nested folder.
 2. Keep the existing update-channel files in place:
    - `.github/workflows/publish-update-manifest.yml`
    - `scripts/generate-update-manifest.mjs`
    - `updates/stable.json`
 3. In GitHub, open **Settings → Pages** and keep **Deploy from a branch → main → /(root)**.
-4. GitHub Pages publishes the website at `https://funtha.github.io/BinderGTAV/`.
+4. GitHub Pages publishes the website at `https://funtha.github.io/Funtha_Network/`.
 
 ## Install Binder
 
@@ -32,4 +32,4 @@ Each stable release must include these exact assets:
 
 After publishing a stable release, the **Publish Binder stable update channel** workflow updates `updates/stable.json`. If required, run it manually from **Actions → Publish Binder stable update channel → Run workflow**.
 
-**Do not rename the three release assets, move the manifest, or change the update-channel URL** (`https://funtha.github.io/BinderGTAV/updates/stable.json`) without updating and testing the Binder updater at the same time.
+**Do not rename the three release assets, move the manifest, or change the update-channel URL** (`https://funtha.github.io/Funtha_Network/updates/stable.json`) without updating and testing the Binder updater at the same time.

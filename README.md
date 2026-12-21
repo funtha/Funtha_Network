@@ -10,6 +10,11 @@ Upload the contents of this folder directly to the website repository root: `ind
 
 Open repository **Settings → Pages** and select **Deploy from a branch → main → /(root)**.
 
+## FUNTHA Network projects
+
+- BinderGTAV releases remain configured through `funtha/BinderGTAV`.
+- The upcoming AI Helper code repository is planned as `funtha/Helper`; the website introduces the project without linking to a repository that is not yet ready.
+
 ## Release assets and update flow
 
 The site reads the latest public, non-draft, non-prerelease GitHub Release from `funtha/BinderGTAV`. Each stable release must use a unique SemVer tag such as `v3.0.6`, matching the technical app version, and include BOTH exact assets:
@@ -35,7 +40,7 @@ The `RELEASE-MANIFEST.json` asset is required alongside both EXEs. `.github/work
 
 The public channel URL for the desktop app is:
 
-`https://funtha.github.io/BinderGTAV/updates/stable.json`
+`https://funtha.github.io/Funtha_Network/updates/stable.json`
 
 For a release, attach these exact assets:
 
@@ -47,7 +52,7 @@ The generated website manifest includes version, release URL, download URLs, siz
 
 ### First deployment
 
-1. Upload the full archive contents to the root of `funtha/BinderGTAV`, including `.github/`, `updates/`, `scripts/`, `robots.txt`, and `sitemap.xml`.
+1. Upload the full archive contents to the root of `funtha/Funtha_Network`, including `.github/`, `updates/`, `scripts/`, `robots.txt`, and `sitemap.xml`.
 2. Confirm GitHub Pages is set to `main` → `/(root)`.
 3. Open **Settings → Actions → General** and ensure the workflow is allowed to write repository contents (the workflow requests `contents: write`).
 4. Run the workflow manually once to sync the current stable release into `updates/stable.json`.

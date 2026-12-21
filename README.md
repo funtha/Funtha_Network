@@ -1,6 +1,6 @@
-# Binder — official website
+# FUNTHA Network — BinderGTAV project website
 
-Bilingual static GitHub Pages site for Binder. Publish this archive directly to the repository root (`main` → `/(root)`).
+Bilingual static GitHub Pages site for BinderGTAV, a FUNTHA Network project. The page also introduces AI Helper as an upcoming search-focused project. Publish this archive directly to the repository root (`main` → `/(root)`).
 
 ## Files
 

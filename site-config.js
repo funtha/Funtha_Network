@@ -1,6 +1,6 @@
 /*
- * Binder website / update-channel configuration.
- * The website repository and app release repository can be different.
+ * FUNTHA Network website / BinderGTAV update-channel configuration.
+ * Keep the Binder release repository wiring unchanged.
  */
 window.BINDER_CONFIG = Object.freeze({
   githubOwner: "funtha",

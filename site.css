@@ -127,3 +127,270 @@ img, svg, video, canvas { max-width: 100%; }
 .install-step-list li small { margin-top: 5px; color: #8fa7b9; font-size: 9px; line-height: 1.6; overflow-wrap: anywhere; }
 .install-existing { grid-column: 1 / -1; margin: 0; padding-top: 13px; border-top: 1px solid #263f54; color: #91a8ba; font-size: 10px; line-height: 1.7; }
 .install-existing b { color: #dceaf2; }
+
+/* FUNTHA Network platform branding and AI Helper project card. */
+.brand-funtha img{width:142px;height:auto;max-height:50px;object-fit:contain;border-radius:0;box-shadow:none}
+.footer-brand img{width:122px;height:auto;max-height:42px}
+.language-brand-funtha img{width:150px;height:auto;max-height:56px;border-radius:0}
+.ai-helper-section{padding-top:12px}
+.ai-helper-card{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:18px;padding:22px 24px;border:1px solid #34435f;border-radius:13px;background:linear-gradient(115deg,#122438 0%,#101d2d 68%,#1b1734 100%);box-shadow:0 18px 36px #0003}
+.ai-helper-icon{width:52px;height:52px;display:grid;place-items:center;border:1px solid #54468b;border-radius:12px;background:linear-gradient(145deg,#29234b,#18243a);color:#bda7ff;font-size:34px;line-height:1;box-shadow:0 0 24px #8d69ff22}
+.ai-helper-kicker{font-size:8px;letter-spacing:1.2px;color:#9b8ae4;font-weight:800;margin-bottom:7px}
+.ai-helper-copy h3{font-size:16px;margin:0 0 6px;color:#edf4fb}
+.ai-helper-copy p{font-size:11px;line-height:1.7;color:#91a8ba;margin:0;max-width:760px}
+.ai-helper-status{padding:8px 11px;border:1px solid #51417f;background:#211b3c;color:#c7b8ff;border-radius:999px;font-size:8px;letter-spacing:.8px;font-weight:900;white-space:nowrap}
+@media(max-width:760px){.brand-funtha img{width:128px}.footer-brand img{width:116px}.ai-helper-card{grid-template-columns:48px minmax(0,1fr);gap:14px;padding:18px}.ai-helper-icon{width:46px;height:46px;font-size:30px}.ai-helper-status{grid-column:2;justify-self:start}}
+@media(max-width:520px){.brand-funtha img{width:112px}.language-brand-funtha img{width:135px}.ai-helper-card{grid-template-columns:1fr}.ai-helper-status{grid-column:1}}
+
+
+/* FUNTHA Network visual alignment — launcher palette and decorative artwork only.
+   Layout, section order, content hierarchy, and Binder release logic stay unchanged. */
+:root {
+  --bg: #030817;
+  --panel: #07142b;
+  --panel2: #0b1a37;
+  --panel3: #11254a;
+  --line: #263c66;
+  --cyan: #168dff;
+  --teal: #20d78a;
+  --muted: #a8b8d3;
+  --text: #e7edfc;
+  --white: #f6f8ff;
+  --purple: #9850ff;
+  --gold: #ffca27;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 82% -12%, rgba(20, 91, 211, .25) 0, transparent 36%),
+    radial-gradient(ellipse at 9% 35%, rgba(105, 54, 190, .13) 0, transparent 30%),
+    var(--bg);
+}
+.ambient-one { background: #168dff; opacity: .13; }
+.ambient-two { background: #8b45f6; opacity: .12; }
+
+.topbar {
+  border-bottom-color: rgba(72, 128, 214, .32);
+  background: rgba(3, 8, 23, .94);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .14);
+}
+.topbar::after {
+  content: "";
+  position: absolute;
+  left: max(24px, calc((100vw - 1200px)/2));
+  right: max(24px, calc((100vw - 1200px)/2));
+  bottom: -1px;
+  height: 1px;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(22,141,255,.65), rgba(152,80,255,.42), transparent);
+}
+.brand img { box-shadow: 0 0 24px rgba(22,141,255,.2); }
+.main-nav a:hover, .footer-links a:hover { color: #82c6ff; }
+.language-button {
+  border-color: rgba(82, 133, 204, .42);
+  background: #0a1731;
+  color: #dce8fa;
+}
+.language-button:hover { border-color: #168dff; }
+.globe { color: #68b8ff; }
+.header-download {
+  background: linear-gradient(110deg, #168dff, #0759d9);
+  color: #fff;
+  box-shadow: 0 7px 22px rgba(0, 91, 220, .22);
+}
+.header-download:hover { filter: brightness(1.12); }
+.mobile-menu { color: #83c7ff; border-color: rgba(60, 125, 215, .45); }
+
+.eyebrow { color: #68b8ff; }
+.eyebrow-dot { background: #168dff; box-shadow: 0 0 12px rgba(22,141,255,.65); }
+.hero h1 span {
+  background: linear-gradient(100deg, #39a7ff 0%, #168dff 56%, #9a55ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+.hero-lead { color: #a9bad7; }
+.button-primary {
+  background: linear-gradient(110deg, #168dff 0%, #0759d9 72%, #314de0 100%);
+  color: #fff;
+  box-shadow: 0 8px 26px rgba(0, 91, 220, .23);
+}
+.button-primary:hover { box-shadow: 0 10px 30px rgba(22,141,255,.3); }
+.button-secondary {
+  background: linear-gradient(135deg, rgba(15,35,72,.95), rgba(11,24,48,.95));
+  border-color: rgba(77, 132, 208, .48);
+  color: #e0eaff;
+}
+.button-secondary:hover { border-color: #168dff; }
+.hero-proof { color: #9eafd0; }
+.proof-divider { background: rgba(91, 133, 204, .35); }
+
+/* Reuse the launcher's exact city artwork as a subtle visual accent behind the existing Binder preview. */
+.hero-visual { isolation: isolate; }
+.hero-visual::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 12px 0 12px;
+  border: 1px solid rgba(55, 125, 230, .24);
+  border-radius: 19px;
+  background:
+    linear-gradient(90deg, rgba(3,9,25,.72), rgba(4,10,28,.4)),
+    url('./hero-generated.webp') center / cover no-repeat;
+  opacity: .62;
+  box-shadow: inset 0 0 60px rgba(15, 91, 211, .16), 0 0 38px rgba(17, 89, 206, .1);
+}
+.visual-glow { background: #168dff; opacity: .16; }
+.visual-window {
+  z-index: 1;
+  background: #050d20;
+  border-color: rgba(70, 132, 220, .48);
+  box-shadow: 0 34px 90px #0009, 0 0 0 7px rgba(16, 45, 91, .42), 0 0 32px rgba(22,141,255,.12);
+}
+.visual-topbar { background: #050c1c; border-bottom-color: rgba(62, 111, 187, .3); }
+.visual-sidebar { background: #061126; border-right-color: rgba(59, 105, 178, .26); }
+.visual-nav span, .visual-stat small, .visual-greeting small { color: #62b4ff; }
+.visual-nav.active { background: linear-gradient(110deg, rgba(12,93,202,.42), rgba(20,44,93,.62)); border-color: rgba(45,139,242,.4); }
+.visual-sidebar-project { background: #0b1b39; border-color: rgba(69,119,194,.38); }
+.visual-stat { background: #0a1832; border-color: rgba(69,119,194,.34); }
+.visual-detection { background: #0a1b37; border-color: rgba(52,127,219,.38); }
+.floating-chip { background: #0a1832; border-color: rgba(74,133,213,.48); }
+.floating-chip small, .chip-icon { color: #7ac6ff; }
+.chip-icon { background: #102b59; }
+
+/* Same lower-night artwork as the launcher, used as a restrained strip decoration. */
+.ticker-wrap {
+  border-top-color: rgba(69, 120, 204, .32);
+  border-bottom-color: rgba(69, 120, 204, .32);
+  background:
+    linear-gradient(90deg, rgba(3, 9, 25, .9), rgba(5, 13, 34, .76), rgba(3, 9, 25, .9)),
+    url('./teaser-generated.webp') center 51% / cover no-repeat;
+}
+.ticker span { color: #a6b8d8; }
+.ticker b { color: #ffca27; text-shadow: 0 0 10px rgba(255,202,39,.2); }
+
+.section-heading h2, .compat-copy h2, .download-copy h2 { color: #f3f6ff; }
+.section-heading > p { color: #a2b2cf; }
+.feature-card {
+  background: linear-gradient(145deg, #0d1d3d 0%, #08152d 78%);
+  border-color: rgba(76, 123, 196, .38);
+  box-shadow: inset 0 1px rgba(255,255,255,.025), 0 12px 28px rgba(0,0,0,.12);
+}
+.feature-card:hover { border-color: rgba(36, 145, 255, .72); box-shadow: 0 12px 30px rgba(0, 78, 190, .13); }
+.feature-card-large { background: linear-gradient(145deg, #102951 0%, #0b1935 82%); }
+.feature-icon {
+  background: linear-gradient(145deg, #102c58, #17244a);
+  border-color: rgba(45, 135, 238, .48);
+  color: #71bdff;
+}
+.feature-index { color: #8299c4; }
+.feature-card p { color: #a2b2cf; }
+.profile-preview-row { background: #0a1b37; border-color: rgba(69,119,194,.42); }
+.project-badge { background: #12336a; color: #e3f1ff; }
+.checkmark, .row-arrow { color: #59adff; }
+.keycap-row kbd { border-color: rgba(88,139,206,.55); background: #12264a; }
+
+.ai-helper-card {
+  position: relative;
+  overflow: hidden;
+  border-color: rgba(143, 81, 240, .48);
+  background:
+    radial-gradient(ellipse at 91% 50%, rgba(132, 65, 255, .2), transparent 31%),
+    linear-gradient(115deg, #0b1d3e 0%, #101634 58%, #1c1241 100%);
+  box-shadow: 0 18px 38px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.035);
+}
+.ai-helper-card::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  right: 12px;
+  top: 0;
+  width: 165px;
+  height: 100%;
+  pointer-events: none;
+  background: url('./ai-brain-generated.webp') center / contain no-repeat;
+  opacity: .25;
+  filter: saturate(1.12);
+}
+.ai-helper-icon, .ai-helper-copy, .ai-helper-status { position: relative; z-index: 1; }
+.ai-helper-icon {
+  border-color: rgba(151, 93, 255, .58);
+  background: linear-gradient(145deg, #2b1b5b, #111d43);
+  color: #c7a5ff;
+  box-shadow: 0 0 24px rgba(141,105,255,.18);
+}
+.ai-helper-kicker { color: #b99bff; }
+.ai-helper-copy p { color: #a9b8d5; }
+.ai-helper-status { border-color: rgba(151, 93, 255, .46); background: rgba(80, 43, 150, .3); color: #d2bdff; }
+
+.compat-section {
+  background: linear-gradient(180deg, rgba(5, 13, 32, .15), rgba(10, 25, 54, .42), rgba(5, 13, 32, .14));
+  border-top: 1px solid rgba(69, 119, 193, .16);
+  border-bottom: 1px solid rgba(69, 119, 193, .16);
+}
+.compat-copy > p { color: #a2b2cf; }
+.compat-note { background: rgba(10, 25, 53, .72); border-color: rgba(76, 123, 196, .35); }
+.compat-card { background: linear-gradient(145deg, #0b1a36, #071329); border-color: rgba(77, 126, 202, .42); box-shadow: 0 18px 42px rgba(0,0,0,.2); }
+.compat-card-head { color: #9cb7e3; border-bottom-color: rgba(80,130,204,.22); }
+.compat-row { border-bottom-color: rgba(80,130,204,.16); }
+.compat-logo { background: #112a55; border-color: rgba(64,133,225,.44); color: #84c5ff; }
+.compat-check { color: #37d995; }
+.compat-footnote { color: #8199c1; }
+
+.download-panel {
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(20, 100, 222, .2), transparent 42%),
+    linear-gradient(110deg, #0c1f42, #0a1732 58%, #181338);
+  border-color: rgba(70, 127, 213, .48);
+  box-shadow: 0 24px 70px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.035);
+}
+.download-copy > p { color: #a8b8d3; }
+.release-card { background: #060f24; border-color: rgba(75,126,201,.45); }
+.release-card-top { border-bottom-color: rgba(72,121,191,.26); }
+.release-card-top small { color: #9aadd0; }
+.release-version-row span { color: #8198c1; }
+.release-date { color: #9caecf; }
+.release-notes { background: #0b1a37; border-color: rgba(72,121,191,.3); }
+.release-link { color: #79beff; }
+.release-refresh { border-color: rgba(77,130,207,.48); background: #0c1b3a; color: #bed6f5; }
+.release-refresh:hover { border-color: #168dff; color: #fff; }
+.download-disclaimer { color: #8297bb; }
+.install-guide { background: linear-gradient(145deg, #0e2042, #09162e 82%); border-color: rgba(77,126,202,.38); }
+.install-guide-heading p, .install-existing { color: #9aadd0; }
+.install-step-list li { background: #091832; border-color: rgba(73,122,197,.35); }
+.install-step-number { color: #6dbaff; }
+.install-step-list li b { color: #e7efff; }
+.install-step-list li small { color: #9baed0; }
+
+.faq-list, .faq-item { border-color: rgba(77, 126, 202, .32); }
+.faq-item summary { color: #e3ecff; }
+.faq-item summary:after { color: #79beff; }
+.faq-item p { color: #9eafd0; }
+.footer {
+  border-top-color: rgba(69, 119, 193, .32);
+  background: linear-gradient(110deg, #030a1d, #07132c 70%, #0e1030);
+}
+.footer-inner > p { color: #93a8ce; }
+.footer-bottom { border-top-color: rgba(69,119,193,.2); color: #788eb8; }
+
+.language-overlay { background: rgba(2, 6, 19, .94); }
+.language-dialog {
+  background: linear-gradient(145deg, #0d1f42, #07142c 64%, #171238);
+  border-color: rgba(72, 132, 220, .48);
+  box-shadow: 0 26px 90px #000b, 0 0 35px rgba(22,141,255,.12);
+}
+.language-brand small { color: #83c7ff; border-color: rgba(65,136,220,.4); }
+.language-kicker { color: #70baff; }
+.language-dialog h2 span { color: #68b8ff; }
+.language-description { color: #a6b8d8; }
+.language-options button, .language-option { background: #0c1d3b; border-color: rgba(76,126,202,.38); }
+.language-option:hover, .language-option.recommended { border-color: #168dff; background: #102956; }
+.language-flag { background: #12366d; color: #a9d7ff; }
+.flag-en { background: #22234f; color: #d0c4ff; }
+.language-arrow, .language-lock { color: #78bdff; }
+.language-footer { border-top-color: rgba(75,126,202,.27); color: #8da3cc; }
+
+/* Keep the original layout responsive; only add palette-consistent focus/hover decoration. */
+:focus-visible { outline-color: #55adff; }
+@media (max-width: 760px) {
+  .topbar::after { left: 14px; right: 14px; }
+}

@@ -4,7 +4,7 @@ Bilingual static GitHub Pages site for BinderGTAV, a FUNTHA Network project. The
 
 ## Files
 
-Upload the contents of this folder directly to the website repository root: `index.html`, `site-config.js`, `.nojekyll`, and `assets/`.
+Upload the contents of this folder directly to the website repository root (`main` → `/(root)`). The active page uses root-level `index.html`, `site.css`, `site.js`, `site-config.js`, the FUNTHA logo files and the three generated artwork files. The `assets/` folder contains the Binder app logo used in the page preview.
 
 ## GitHub Pages
 

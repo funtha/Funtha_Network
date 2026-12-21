@@ -12,3 +12,10 @@ window.BINDER_CONFIG = Object.freeze({
   stableManifestUrl: "./updates/stable.json",
   supportUrl: ""
 });
+
+// Release information for the network applications.
+window.NETWORK_APPS = Object.freeze([
+  { id: 'binder', name: 'BinderGTAV', repo: 'funtha/BinderGTAV' },
+  { id: 'launcher', name: 'Launcher', repo: 'funtha/Launcher' },
+  { id: 'helper', name: 'Helper', repo: 'funtha/Helper' }
+]);

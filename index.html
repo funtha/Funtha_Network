@@ -35,6 +35,7 @@
   <link rel="stylesheet" href="./site.css">
   <script src="./site-config.js"></script>
   <script defer src="./site.js"></script>
+  <script defer src="./app-updates.js"></script>
 </head>
 <body>
   <div class="ambient ambient-one"></div>
@@ -227,6 +228,15 @@
         </ol>
         <p class="install-existing"><b data-i18n="installExistingTitle">Already have Binder?</b> <span data-i18n="installExistingText">Open Binder and use its built-in update prompt. Use the website installer only for a first installation or manual repair.</span></p>
       </section>
+    </section>
+
+    <section class="section page-width app-updates" id="app-updates" aria-labelledby="appUpdatesTitle">
+      <div class="section-heading">
+        <div><div class="eyebrow" id="appUpdatesEyebrow">FUNTHA NETWORK</div><h2 id="appUpdatesTitle">Application updates</h2></div>
+        <p id="appUpdatesLead">Release information for FUNTHA Network applications.</p>
+      </div>
+      <div class="app-updates-grid" id="appUpdatesGrid" aria-live="polite"></div>
+      <button class="release-refresh" id="refreshAppUpdates" type="button">Refresh status</button>
     </section>
 
     <section class="section faq-section page-width" id="faq">

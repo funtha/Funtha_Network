@@ -53,4 +53,4 @@ Then open `index.html` locally. Release discovery requires an internet connectio
 
 ## GitHub Pages
 
-Keep GitHub Pages configured as **Deploy from a branch → main → /(root)**. This package does not change repository settings or publish anything by itself.
+Keep GitHub Pages configured as **Deploy from a branch → `main` → `/(root)`**. In this setting, `index.html` must sit directly in the repository root; do not put the replacement files inside a folder named `root`, `docs`, or `FUNTHA_Network_Replacement`. The archive is intentionally flat: its top-level `index.html`, `site.css`, `site.js`, and `site-config.js` are the files to copy directly into the repository root. All local page resources use `./` relative paths, which is required for the project site URL `https://funtha.github.io/Funtha_Network/`. This package does not change repository settings or publish anything by itself.

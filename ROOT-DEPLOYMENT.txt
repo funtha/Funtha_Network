@@ -1,0 +1,19 @@
+FUNTHA NETWORK — GITHUB PAGES ROOT DEPLOYMENT
+
+Correct Pages setting:
+  Settings → Pages → Deploy from a branch → main → /(root)
+
+Important:
+- The archive has a flat layout. index.html is at the archive root.
+- Extract the archive and copy its CONTENTS directly into the root of funtha/Funtha_Network on branch main.
+- Do not upload the containing folder as a subfolder. Do not create a folder literally named root.
+- The site uses ./ relative local paths so GitHub Pages resolves files below
+  https://funtha.github.io/Funtha_Network/ correctly.
+- Keep existing .nojekyll, robots.txt, sitemap.xml, Google verification file,
+  existing FUNTHA wordmark files, updates/stable.json, .github workflow,
+  scripts/generate-update-manifest.mjs, and assets/binder-logo.png.
+
+After copying, run from the repository root:
+  node scripts/verify-site.mjs
+
+This package does not change GitHub settings or publish files.

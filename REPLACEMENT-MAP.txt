@@ -27,3 +27,10 @@ KEEP unchanged:
   updates/stable.json
   .github/workflows/publish-update-manifest.yml
   scripts/generate-update-manifest.mjs
+
+
+GITHUB PAGES ROOT RULE:
+  Settings -> Pages -> Deploy from a branch -> main -> /(root)
+  Copy the contents of this archive directly into the repository root.
+  Do NOT create a nested /root or /FUNTHA_Network_Replacement folder.
+  Keep the ./ relative resource paths in index.html.

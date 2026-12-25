@@ -1,12 +1,12 @@
 const languageButtons = document.querySelectorAll('[data-lang]');
     const themeToggle = document.getElementById('themeToggle');
     const pageTitle = {
-      uk: 'FUNTHA Network — ігрова платформа',
-      en: 'FUNTHA Network — gaming platform'
+      uk: 'FUNTHA Network — Launcher, BinderGTAV та AI Helper',
+      en: 'FUNTHA Network — Gaming Platform | Launcher, BinderGTAV & AI Helper'
     };
     const pageDescription = {
-      uk: 'FUNTHA Network об’єднує Launcher, BinderGTAV та AI Helper — ігрові інструменти й довідкові можливості в одній платформі.',
-      en: 'FUNTHA Network brings together Launcher, BinderGTAV and AI Helper — gaming tools and reference features in one platform.'
+      uk: 'FUNTHA Network — ігрова платформа з FUNTHA Launcher, BinderGTAV та AI Helper для GTA V Legacy, Enhanced і RAGE MP.',
+      en: 'FUNTHA Network is a gaming platform featuring FUNTHA Launcher, BinderGTAV and AI Helper for GTA V Legacy, Enhanced and RAGE MP.'
     };
     let currentLanguage = 'uk';
     let launcherReleaseState = { status: 'loading', release: null, asset: null, detail: '' };
@@ -51,6 +51,14 @@ const languageButtons = document.querySelectorAll('[data-lang]');
       document.title = pageTitle[currentLanguage];
       const description = document.querySelector('meta[name="description"]');
       if (description) description.content = pageDescription[currentLanguage];
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      const ogDescription = document.querySelector('meta[property="og:description"]');
+      const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+      const twitterDescription = document.querySelector('meta[name="twitter:description"]');
+      if (ogTitle) ogTitle.content = pageTitle[currentLanguage];
+      if (ogDescription) ogDescription.content = pageDescription[currentLanguage];
+      if (twitterTitle) twitterTitle.content = pageTitle[currentLanguage];
+      if (twitterDescription) twitterDescription.content = pageDescription[currentLanguage];
       renderLauncherDownloadState();
       if (themeToggle) {
         themeToggle.title = currentLanguage === 'uk' ? 'Перемкнути тему' : 'Toggle theme';

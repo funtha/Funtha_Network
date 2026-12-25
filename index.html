@@ -4,31 +4,73 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#030b20">
-  <meta name="description" content="FUNTHA Network об’єднує Launcher, BinderGTAV та AI Helper — ігрові інструменти й довідкові можливості в одній платформі.">
+  <meta name="description" content="FUNTHA Network — ігрова платформа з FUNTHA Launcher, BinderGTAV та AI Helper для GTA V Legacy, Enhanced і RAGE MP.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://funtha.github.io/Funtha_Network/">
-  <link rel="icon" type="image/png" href="./funtha-mark.png">
+  <link rel="icon" type="image/png" href="./assets/launcher-icon.png">
+  <link rel="apple-touch-icon" href="./assets/launcher-icon.png" sizes="512x512">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FUNTHA Network">
   <meta property="og:url" content="https://funtha.github.io/Funtha_Network/">
-  <meta property="og:title" content="FUNTHA Network — ігрова платформа">
-  <meta property="og:description" content="FUNTHA Network об’єднує Launcher, BinderGTAV та AI Helper в одній платформі.">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="FUNTHA Network — Launcher, BinderGTAV та AI Helper">
+  <meta property="og:description" content="FUNTHA Network — ігрова платформа з FUNTHA Launcher, BinderGTAV та AI Helper для GTA V Legacy, Enhanced і RAGE MP.">
   <meta property="og:image" content="https://funtha.github.io/Funtha_Network/funtha-wordmark.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FUNTHA Network — ігрова платформа">
-  <meta name="twitter:description" content="Єдина платформа FUNTHA Network для Launcher, BinderGTAV та AI Helper.">
+  <meta name="twitter:title" content="FUNTHA Network — Launcher, BinderGTAV та AI Helper">
+  <meta name="twitter:description" content="FUNTHA Network — ігрова платформа з FUNTHA Launcher, BinderGTAV та AI Helper для GTA V Legacy, Enhanced і RAGE MP.">
   <meta name="twitter:image" content="https://funtha.github.io/Funtha_Network/funtha-wordmark.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "FUNTHA Network",
-    "url": "https://funtha.github.io/Funtha_Network/",
-    "inLanguage": ["uk", "en"],
-    "publisher": {"@type": "Organization", "name": "FUNTHA Network"}
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://funtha.github.io/Funtha_Network/#website",
+        "name": "FUNTHA Network",
+        "url": "https://funtha.github.io/Funtha_Network/",
+        "inLanguage": ["uk-UA", "en-US"],
+        "publisher": {"@id": "https://funtha.github.io/Funtha_Network/#organization"},
+        "hasPart": [
+          {"@id": "https://funtha.github.io/Funtha_Network/#launcher"},
+          {"@id": "https://funtha.github.io/Funtha_Network/#bindergtav"},
+          {"@id": "https://funtha.github.io/Funtha_Network/#ai-helper"}
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://funtha.github.io/Funtha_Network/#organization",
+        "name": "FUNTHA Network",
+        "url": "https://funtha.github.io/Funtha_Network/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://funtha.github.io/Funtha_Network/#launcher",
+        "name": "FUNTHA Network Launcher",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows",
+        "description": "The central FUNTHA Network application for accessing projects, downloads and settings."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://funtha.github.io/Funtha_Network/#bindergtav",
+        "name": "BinderGTAV",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Windows",
+        "description": "A GTA V binder for managing binds, profiles and settings, available through FUNTHA Network Launcher."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://funtha.github.io/Funtha_Network/#ai-helper",
+        "name": "AI Helper",
+        "description": "An AI Helper project for gaming. It is in development.",
+        "creativeWorkStatus": "In development"
+      }
+    ]
   }
   </script>
-  <title>FUNTHA Network — ігрова платформа</title>
+  <title>FUNTHA Network — Launcher, BinderGTAV та AI Helper</title>
   <link rel="stylesheet" href="./site.css">
   <script src="./site-config.js"></script>
   <script defer src="./site.js"></script>

@@ -1,0 +1,29 @@
+FUNTHA Network replacement map
+
+REPLACE existing:
+  index.html
+  site.css
+  site.js
+  site-config.js
+  README.md
+  scripts/verify-site.mjs
+
+ADD (do not remove existing assets):
+  assets/brand-header-dark.png
+  assets/brand-header-light.png
+  assets/launcher-icon.png
+  assets/binder-icon.png
+  assets/ai-helper-icon.png
+
+KEEP unchanged:
+  .nojekyll
+  robots.txt
+  sitemap.xml
+  google46d3762925551069.html
+  funtha-mark.png
+  funtha-wordmark.png
+  funtha-wordmark.svg
+  assets/binder-logo.png
+  updates/stable.json
+  .github/workflows/publish-update-manifest.yml
+  scripts/generate-update-manifest.mjs

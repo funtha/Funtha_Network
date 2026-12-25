@@ -1,264 +1,331 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#030817">
-  <meta name="description" content="FUNTHA Network is the home of BinderGTAV and upcoming projects such as AI Helper. Discover the Binder Windows app for GTA V and RAGE MP.">
+  <meta name="theme-color" content="#030b20">
+  <meta name="description" content="FUNTHA Network об’єднує Launcher, BinderGTAV та AI Helper — ігрові інструменти й довідкові можливості в одній платформі.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://funtha.github.io/Funtha_Network/">
+  <link rel="icon" type="image/png" href="./funtha-mark.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FUNTHA Network">
   <meta property="og:url" content="https://funtha.github.io/Funtha_Network/">
-  <meta property="og:title" content="FUNTHA Network — BinderGTAV">
-  <meta property="og:description" content="BinderGTAV is part of FUNTHA Network. Explore the Windows app and learn about AI Helper, an upcoming search-focused project.">
+  <meta property="og:title" content="FUNTHA Network — ігрова платформа">
+  <meta property="og:description" content="FUNTHA Network об’єднує Launcher, BinderGTAV та AI Helper в одній платформі.">
   <meta property="og:image" content="https://funtha.github.io/Funtha_Network/funtha-wordmark.png">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="FUNTHA Network — BinderGTAV">
-  <meta name="twitter:description" content="BinderGTAV and upcoming FUNTHA Network projects, including AI Helper.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FUNTHA Network — ігрова платформа">
+  <meta name="twitter:description" content="Єдина платформа FUNTHA Network для Launcher, BinderGTAV та AI Helper.">
   <meta name="twitter:image" content="https://funtha.github.io/Funtha_Network/funtha-wordmark.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "BinderGTAV",
-    "publisher": {"@type": "Organization", "name": "FUNTHA Network"},
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Windows 10, Windows 11",
-    "description": "A Windows profile and hotkey manager for GTA V Legacy, GTA V Enhanced and RAGE MP.",
+    "@type": "WebSite",
+    "name": "FUNTHA Network",
     "url": "https://funtha.github.io/Funtha_Network/",
-    "image": "https://funtha.github.io/Funtha_Network/funtha-wordmark.png"
+    "inLanguage": ["uk", "en"],
+    "publisher": {"@type": "Organization", "name": "FUNTHA Network"}
   }
   </script>
-  <title>FUNTHA Network — BinderGTAV</title>
-  <link rel="icon" type="image/png" href="./funtha-mark.png">
+  <title>FUNTHA Network — ігрова платформа</title>
   <link rel="stylesheet" href="./site.css">
   <script src="./site-config.js"></script>
   <script defer src="./site.js"></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-
-  <header class="topbar">
-    <a class="brand brand-funtha" href="#home" aria-label="FUNTHA Network home">
-      <img src="./funtha-wordmark.png" alt="FUNTHA Network">
-    </a>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#features" data-i18n="navFeatures">Features</a>
-      <a href="#ai-helper" data-i18n="navAIHelper">AI Helper</a>
-      <a href="#compatibility" data-i18n="navCompatibility">Compatibility</a>
-      <a href="#download" data-i18n="navDownload">Download</a>
-      <a href="#faq" data-i18n="navFaq">FAQ</a>
-    </nav>
-    <div class="header-actions">
-      <button class="language-button" id="languageOpen" type="button" aria-label="Change language">
-        <span class="globe">◎</span><span id="currentLanguage">EN</span><span class="chevron">⌄</span>
-      </button>
-      <a class="header-download" href="#download" data-i18n="getBinder">Get Binder</a>
-      <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="FUNTHA Network — головна">
+        <img src="./assets/brand-header-dark.png" alt="FUNTHA Network" data-light-src="./assets/brand-header-light.png" data-dark-src="./assets/brand-header-dark.png">
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Головна навігація">
+        <a class="nav-link active" href="#home"><svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3 10.7 12 3l9 7.7v10.1a.9.9 0 0 1-.9.9h-5.6v-6.1h-5v6.1H3.9a.9.9 0 0 1-.9-.9z"/></svg><span data-ua="Головна" data-en="Home">Головна</span></a>
+        <a class="nav-link" href="#projects"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m12 2.5 8.5 4.8v9.4L12 21.5l-8.5-4.8V7.3z"/><path d="m3.8 7.4 8.2 4.8 8.2-4.8M12 12.2v9"/></svg><span data-ua="Проєкти" data-en="Projects">Проєкти</span></a>
+        <a class="nav-link" href="#features"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="m12 2.5 2.8 5.7 6.3.9-4.5 4.4 1.1 6.3-5.7-3-5.7 3 1.1-6.3L3 9.1l6.2-.9z"/></svg><span data-ua="Можливості" data-en="Features">Можливості</span></a>
+        <a class="nav-link" href="#about"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="12" r="9.3"/><path d="M12 11v5m0-8h.01"/></svg><span data-ua="Про FUNTHA Network" data-en="About FUNTHA Network">Про FUNTHA Network</span></a>
+        <a class="nav-link" href="#downloads"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h13M13 3l4 4-4 4M20 17H7m4-4-4 4 4 4"/></svg><span data-ua="Завантаження" data-en="Downloads">Завантаження</span></a>
+        <a class="nav-link" href="#faq"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8.9 8.9a3.2 3.2 0 1 1 5.5 2.2c-1.1 1-2.4 1.4-2.4 3.1m0 3h.01"/><circle cx="12" cy="12" r="9.3"/></svg><span>FAQ</span></a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" aria-label="Language">
+          <button class="selected" type="button" data-lang="uk">UA</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <button class="theme-button" id="themeToggle" type="button" aria-label="Перемкнути тему" title="Перемкнути тему"><span aria-hidden="true">☼</span></button>
+        <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Відкрити меню"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
     </div>
   </header>
 
-  <main id="home">
-    <section class="hero page-width">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">GTA V · RAGE MP · WINDOWS</span></div>
-        <h1 data-i18n="heroTitle">Your game commands.<br><span>One Binder.</span></h1>
-        <p class="hero-lead" data-i18n="heroLead">Keep your GTA V profiles, projects and hotkeys organised. Switch between Legacy and Enhanced, and send your saved text only when the matching game window is active.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#download"><span data-i18n="downloadNow">Download Binder</span><span class="button-arrow">↗</span></a>
-          <a class="button button-secondary" href="#features" data-i18n="exploreFeatures">Explore features</a>
-        </div>
-        <div class="hero-proof">
-          <span><i class="status-light"></i><span data-i18n="stableRelease">Stable release</span></span>
-          <span class="proof-divider"></span>
-          <span data-i18n="windowsOnly">Windows 10/11 · x64</span>
-        </div>
-      </div>
-
-      <div class="hero-visual" aria-label="Binder application preview">
-        <div class="visual-glow"></div>
-        <div class="visual-window">
-          <div class="visual-topbar">
-            <div class="visual-brand"><img src="./assets/binder-logo.png" alt=""><b>BINDER</b></div>
-            <div class="visual-window-controls"><i></i><i></i><i></i></div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow" data-ua="Ігрова платформа" data-en="Gaming platform">Ігрова платформа</div>
+          <h1><span>FUNTHA</span><span class="network">NETWORK</span></h1>
+          <p class="hero-tagline" data-ua="Єдина платформа. Більше можливостей." data-en="One platform. More possibilities.">Єдина платформа. Більше можливостей.</p>
+          <p class="hero-description" data-ua="FUNTHA Network об’єднує кілька проєктів в одному місці: Launcher, BinderGTAV та AI Helper." data-en="FUNTHA Network brings multiple projects together in one place: Launcher, BinderGTAV and AI Helper.">FUNTHA Network об’єднує кілька проєктів в одному місці: Launcher, BinderGTAV та AI Helper.</p>
+          <div class="compatibility">
+            <div class="gta-mark">GTA V</div>
+            <div><strong data-ua="Підтримка всіх версій GTA V" data-en="Support for all GTA V versions">Підтримка всіх версій GTA V</strong><span>Legacy&nbsp; • &nbsp;Enhanced&nbsp; • &nbsp;RAGE MP</span></div>
           </div>
-          <div class="visual-body">
-            <aside class="visual-sidebar">
-              <div class="visual-nav active"><span>⌂</span><b data-i18n="previewHome">Home</b></div>
-              <div class="visual-nav"><span>▦</span><b data-i18n="previewProjects">Projects</b></div>
-              <div class="visual-nav"><span>⌨</span><b data-i18n="previewBinds">Binds</b></div>
-              <div class="visual-nav"><span>⚙</span><b data-i18n="previewSettings">Settings</b></div>
-              <div class="visual-sidebar-project"><span>🎮</span><div><b>Ukraine GTA 5</b><small>GTA V Enhanced</small></div></div>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#downloads"><span>⇩</span><span data-ua="Завантажити Launcher" data-en="Download Launcher">Завантажити Launcher</span></a>
+            <a class="button button-secondary" href="#projects"><span data-ua="Дізнатися більше" data-en="Learn more">Дізнатися більше</span><span class="arrow">↓</span></a>
+          </div>
+        </div>
+
+        <div class="launcher-showcase" aria-label="Попередній вигляд FUNTHA Network Launcher">
+          <div class="launcher-window">
+            <aside class="launcher-sidebar">
+              <div class="launcher-brand"><span class="f-mark">F</span><span>FUNTHA<br><small style="color:#17aaff;font-size:9px;letter-spacing:2px">NETWORK</small></span></div>
+              <div class="sidebar-item selected"><span class="sidebar-symbol">⌂</span><span data-ua="Головна" data-en="Home">Головна</span></div>
+              <div class="sidebar-item"><span class="sidebar-symbol">⇩</span><span data-ua="Завантаження" data-en="Downloads">Завантаження</span></div>
+              <div class="sidebar-item"><span class="sidebar-symbol">⟳</span><span data-ua="Оновлення" data-en="Updates">Оновлення</span></div>
+              <div class="sidebar-item"><span class="sidebar-symbol">⚙</span><span data-ua="Налаштування" data-en="Settings">Налаштування</span></div>
+              <div class="sidebar-item"><span class="sidebar-symbol">ⓘ</span><span data-ua="Про нас" data-en="About">Про нас</span></div>
+              <div class="sidebar-caption" data-ua="ПРОЄКТИ" data-en="PROJECTS">ПРОЄКТИ</div>
+              <div class="sidebar-item"><span class="sidebar-symbol">◈</span>BinderGTAV</div>
             </aside>
-            <div class="visual-content">
-              <div class="visual-status"><i></i><span data-i18n="previewReady">Profiles ready to configure</span></div>
-              <div class="visual-greeting"><small data-i18n="previewDashboard">DASHBOARD</small><h3 data-i18n="previewWelcome">Welcome to Binder</h3><p data-i18n="previewDescription">Your workspace is ready.</p></div>
-              <div class="visual-stat-grid">
-                <div class="visual-stat"><span>◈</span><small data-i18n="previewProfile">ACTIVE PROFILE</small><b>Ukraine GTA 5</b></div>
-                <div class="visual-stat"><span>⌨</span><small data-i18n="previewShortcuts">GLOBAL SHORTCUTS</small><b data-i18n="previewConfigured">Configured</b></div>
+            <div class="launcher-content">
+              <div class="launcher-topline"><span>We develop. We create. We inspire.</span><span>UA&nbsp;&nbsp; EN&nbsp;&nbsp; ◉</span></div>
+              <h2>FUNTHA <span>NETWORK</span></h2>
+              <p class="launcher-caption" data-ua="Твій центр можливостей у світі GTA та не тільки." data-en="Your hub of possibilities in GTA and beyond.">Твій центр можливостей у світі GTA та не тільки.</p>
+              <div class="mini-grid">
+                <div class="mini-card">
+                  <img src="./assets/binder-icon.png" alt="BinderGTAV icon">
+                  <div><h3>BinderGTAV</h3><p data-ua="Надійний біндер для GTA V з підтримкою профілів та налаштувань." data-en="A reliable GTA V binder with profiles and settings.">Надійний біндер для GTA V з підтримкою профілів та налаштувань.</p><span class="mini-action" data-ua="Перейти до розділу" data-en="Open project">Перейти до розділу</span></div>
+                </div>
+                <div class="mini-card helper">
+                  <img src="./assets/ai-helper-icon.png" alt="AI Helper icon">
+                  <div><h3>AI Helper</h3><span class="mini-state" data-ua="У розробці" data-en="In development">У розробці</span><p data-ua="Пошук та допомога в грі." data-en="Search and in-game assistance.">Пошук та допомога в грі.</p></div>
+                </div>
               </div>
-              <div class="visual-detection"><div><i></i><b data-i18n="previewDetection">Game detection</b></div><small data-i18n="previewDetectionText">GTA V Legacy / Enhanced · RAGE MP</small></div>
+              <div class="mini-status"><span>▥&nbsp; <span data-ua="Статус проєктів" data-en="Project status">Статус проєктів</span></span><span class="status-green"><i class="status-dot" style="background:#35df93"></i>BinderGTAV&nbsp; <span data-ua="Не встановлено" data-en="Not installed">Не встановлено</span></span></div>
             </div>
           </div>
         </div>
-        <div class="floating-chip chip-top"><span class="chip-icon">⌘</span><div><small data-i18n="chipHotkeys">HOTKEYS</small><b data-i18n="chipInstant">Ready when you are</b></div></div>
-        <div class="floating-chip chip-bottom"><span class="chip-dot"></span><div><small data-i18n="chipStatus">STATUS</small><b data-i18n="chipProtected">Game-window check</b></div></div>
       </div>
     </section>
 
-    <section class="ticker-wrap" aria-label="Binder capabilities">
-      <div class="ticker page-width">
-        <span>GTA V LEGACY</span><b>✦</b><span>GTA V ENHANCED</span><b>✦</b><span>RAGE MP</span><b>✦</b><span>GLOBAL HOTKEYS</span><b>✦</b><span>PROFILE MANAGEMENT</span>
+    <section class="projects" id="projects">
+      <div class="section-heading"><h2 data-ua="Наші проєкти" data-en="Our projects">Наші проєкти</h2></div>
+      <div class="project-grid">
+        <article class="project-card launcher" id="launcher">
+          <div class="project-icon-wrap"><img class="project-icon" src="./assets/launcher-icon.png" alt="FUNTHA Network Launcher icon"></div>
+          <div class="project-copy">
+            <h3>FUNTHA Network Launcher</h3>
+            <p data-ua="Центральний додаток платформи." data-en="The central application of the platform.">Центральний додаток платформи.</p>
+            <p class="project-note" data-ua="Єдиний доступ до проєктів, завантажень та налаштувань." data-en="One place for projects, downloads and settings.">Єдиний доступ до проєктів, завантажень та налаштувань.</p>
+            <a class="card-link" href="#about"><span data-ua="Дізнатися більше" data-en="Learn more">Дізнатися більше</span><span>→</span></a>
+          </div>
+        </article>
+        <article class="project-card binder">
+          <div class="project-icon-wrap"><img class="project-icon" src="./assets/binder-icon.png" alt="BinderGTAV original icon"></div>
+          <div class="project-copy">
+            <h3>BinderGTAV</h3>
+            <p data-ua="Біндер для GTA V Legacy, GTA V Enhanced та RAGE MP." data-en="A binder for GTA V Legacy, GTA V Enhanced and RAGE MP.">Біндер для GTA V Legacy, GTA V Enhanced та RAGE MP.</p>
+            <p class="project-note" data-ua="Завантажується через Launcher як окремий модуль." data-en="Loaded through Launcher as a separate module.">Завантажується через Launcher як окремий модуль.</p>
+            <a class="card-link" href="#about"><span data-ua="Дізнатися більше" data-en="Learn more">Дізнатися більше</span><span>→</span></a>
+          </div>
+        </article>
+        <article class="project-card helper">
+          <div class="project-icon-wrap"><img class="project-icon" src="./assets/ai-helper-icon.png" alt="AI Helper icon"></div>
+          <div class="project-copy">
+            <h3>AI Helper</h3>
+            <p><span class="mini-state" style="font-size:11px;padding:4px 12px;border-radius:30px;background:rgba(148,39,255,.55)" data-ua="У розробці" data-en="In development">У розробці</span></p>
+            <p class="project-note" data-ua="Пошук та допомога в грі для ще більш комфортної гри." data-en="In-game search and assistance for a more comfortable experience.">Пошук та допомога в грі для ще більш комфортної гри.</p>
+            <a class="card-link" href="#about"><span data-ua="Дізнатися більше" data-en="Learn more">Дізнатися більше</span><span>→</span></a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="section page-width" id="features">
-      <div class="section-heading">
-        <div><div class="eyebrow" data-i18n="featuresEyebrow">MADE FOR YOUR WORKFLOW</div><h2 data-i18n="featuresTitle">Everything in its place.</h2></div>
-        <p data-i18n="featuresLead">A focused desktop companion for managing the commands and profiles you use in GTA V and RAGE MP.</p>
-      </div>
+    <section class="content-section features-section" id="features">
+      <div class="section-kicker" data-ua="Можливості платформи" data-en="Platform capabilities">Можливості платформи</div>
+      <div class="section-heading"><h2 data-ua="Усе необхідне — в одній екосистемі" data-en="Everything you need in one ecosystem">Усе необхідне — в одній екосистемі</h2></div>
+      <p class="section-lead" data-ua="FUNTHA Network поєднує окремі інструменти в зручну платформу: від керування програмами та ігровими налаштуваннями до швидкого пошуку потрібної інформації під час гри." data-en="FUNTHA Network brings separate tools together in one convenient platform — from managing applications and game settings to finding the information you need while playing.">FUNTHA Network поєднує окремі інструменти в зручну платформу: від керування програмами та ігровими налаштуваннями до швидкого пошуку потрібної інформації під час гри.</p>
       <div class="feature-grid">
-        <article class="feature-card feature-card-large">
-          <div class="feature-icon">▦</div><div class="feature-index">01 / PROFILES</div>
-          <h3 data-i18n="featureProfilesTitle">Profiles by project</h3>
-          <p data-i18n="featureProfilesText">Keep separate profiles for countries, servers and GTA V editions. Switch projects without mixing their binds.</p>
-          <div class="profile-preview"><div class="profile-preview-row"><span class="project-badge">UA</span><div><b>Ukraine GTA 5</b><small>GTA V Enhanced</small></div><span class="checkmark">✓</span></div><div class="profile-preview-row muted-row"><span class="project-badge">UA</span><div><b>Quant</b><small>GTA V Legacy</small></div><span class="row-arrow">›</span></div></div>
+        <article class="feature-card feature-card-blue">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h8M8 12h5M8 16h8"/><circle cx="17" cy="12" r="1" fill="currentColor"/></svg></div>
+          <h3 data-ua="Єдиний центр керування" data-en="One central hub">Єдиний центр керування</h3>
+          <p data-ua="Launcher об’єднує проєкти FUNTHA в одному місці. Переглядай доступні програми, встановлюй їх та керуй їхніми версіями через спільний інтерфейс." data-en="The Launcher brings FUNTHA projects together in one place. Browse available applications, install them and manage their versions through one shared interface.">Launcher об’єднує проєкти FUNTHA в одному місці. Переглядай доступні програми, встановлюй їх та керуй їхніми версіями через спільний інтерфейс.</p>
+          <span class="feature-tag" data-ua="FUNTHA Launcher" data-en="FUNTHA Launcher">FUNTHA Launcher</span>
         </article>
-        <article class="feature-card">
-          <div class="feature-icon">⌨</div><div class="feature-index">02 / SHORTCUTS</div>
-          <h3 data-i18n="featureHotkeysTitle">Global hotkeys</h3>
-          <p data-i18n="featureHotkeysText">Assign key combinations to saved text. Binder checks shortcut conflicts and monitors registration health.</p>
-          <div class="keycap-row"><kbd>ALT</kbd><span>+</span><kbd>1</kbd><i class="key-ready"></i></div>
+        <article class="feature-card feature-card-cyan">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2.8 20 7v5.2c0 4.4-3 7.2-8 9-5-1.8-8-4.6-8-9V7z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></div>
+          <h3 data-ua="Ігрові інструменти" data-en="Gaming tools">Ігрові інструменти</h3>
+          <p data-ua="BinderGTAV створений для зручної роботи з біндами, профілями та налаштуваннями. Передбачена підтримка GTA V Legacy, GTA V Enhanced та RAGE MP." data-en="BinderGTAV is designed to make binds, profiles and settings easier to manage. Support is planned for GTA V Legacy, GTA V Enhanced and RAGE MP.">BinderGTAV створений для зручної роботи з біндами, профілями та налаштуваннями. Передбачена підтримка GTA V Legacy, GTA V Enhanced та RAGE MP.</p>
+          <span class="feature-tag" data-ua="BinderGTAV" data-en="BinderGTAV">BinderGTAV</span>
         </article>
-        <article class="feature-card">
-          <div class="feature-icon">◉</div><div class="feature-index">03 / DETECTION</div>
-          <h3 data-i18n="featureDetectionTitle">Game detection</h3>
-          <p data-i18n="featureDetectionText">Detects GTA V Legacy and Enhanced processes, with separate RAGE MP diagnostics and project matching.</p>
-          <div class="detection-preview"><span><i></i> GTA5.exe</span><span><i></i> GTA5_Enhanced.exe</span><span class="detection-tag">RAGE MP</span></div>
+        <article class="feature-card feature-card-purple">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M9 3.5a3 3 0 0 0-3 3A3.5 3.5 0 0 0 4 13a3.2 3.2 0 0 0 3 5.5A3.2 3.2 0 0 0 12 21V5a3 3 0 0 0-3-1.5Z"/><path d="M15 3.5a3 3 0 0 1 3 3 3.5 3.5 0 0 1 2 6.5 3.2 3.2 0 0 1-3 5.5A3.2 3.2 0 0 1 12 21V5a3 3 0 0 1 3-1.5Z"/></svg></div>
+          <h3 data-ua="Розумний пошук інформації" data-en="Smart information search">Розумний пошук інформації</h3>
+          <p data-ua="AI Helper задуманий як внутрішньоігровий помічник. Він допомагатиме знаходити правила, статті, штрафи та службові процедури з урахуванням ролі гравця." data-en="AI Helper is planned as an in-game assistant. It will help find rules, articles, fines and role-specific procedures based on the player's role.">AI Helper задуманий як внутрішньоігровий помічник. Він допомагатиме знаходити правила, статті, штрафи та службові процедури з урахуванням ролі гравця.</p>
+          <span class="feature-tag" data-ua="AI Helper · у розробці" data-en="AI Helper · in development">AI Helper · у розробці</span>
         </article>
-        <article class="feature-card">
-          <div class="feature-icon">↗</div><div class="feature-index">04 / DELIVERY</div>
-          <h3 data-i18n="featureDeliveryTitle">Controlled text delivery</h3>
-          <p data-i18n="featureDeliveryText">Choose fast clipboard paste or simulated typing. Sending is restricted to the matching GTA edition in the foreground.</p>
-          <div class="delivery-preview"><span data-i18n="deliveryPaste">Fast paste</span><span class="delivery-divider"></span><span data-i18n="deliveryTyping">Unicode typing</span></div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-icon">⤓</div><div class="feature-index">05 / BACKUPS</div>
-          <h3 data-i18n="featureBackupTitle">Import & backup</h3>
-          <p data-i18n="featureBackupText">Export and import .binder profiles, with backup and restore support for your saved configuration.</p>
-          <div class="file-preview"><span>▤</span><b>my-profile.binder</b><small>PROFILE</small></div>
-        </article>
-        <article class="feature-card">
-          <div class="feature-icon">⌑</div><div class="feature-index">06 / DESKTOP</div>
-          <h3 data-i18n="featureTrayTitle">Quiet in the tray</h3>
-          <p data-i18n="featureTrayText">Keep Binder out of the way. Minimise it to the Windows system tray and bring it back when needed.</p>
-          <div class="tray-preview"><span>◉</span><span>⌁</span><span>◈</span><span class="tray-highlight">B</span><small data-i18n="trayPreviewText">System tray</small></div>
+        <article class="feature-card feature-card-yellow">
+          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3 3.5 7.5v5c0 4.1 3.2 7 8.5 8.8 5.3-1.8 8.5-4.7 8.5-8.8v-5z"/><path d="m8.5 12 2.1 2.1 5-5"/><path d="M7 3.8 12 1l5 2.8"/></svg></div>
+          <h3 data-ua="Офіційні джерела та перевірка" data-en="Trusted sources and verification">Офіційні джерела та перевірка</h3>
+          <p data-ua="Завантаження мають надходити з офіційних релізів FUNTHA. Для підтримуваних пакетів передбачені перевірка контрольної суми та перевірка довіри до підпису." data-en="Downloads are served from official FUNTHA releases. Supported packages are designed to use checksum verification and trusted signature validation.">Завантаження мають надходити з офіційних релізів FUNTHA. Для підтримуваних пакетів передбачені перевірка контрольної суми та перевірка довіри до підпису.</p>
+          <span class="feature-tag" data-ua="Безпечне завантаження" data-en="Secure downloads">Безпечне завантаження</span>
         </article>
       </div>
     </section>
 
-    <section class="section page-width ai-helper-section" id="ai-helper">
-      <div class="section-heading">
-        <div><div class="eyebrow" data-i18n="aiHelperEyebrow">ANOTHER FUNTHA NETWORK PROJECT</div><h2 data-i18n="aiHelperTitle">AI Helper</h2></div>
-        <p data-i18n="aiHelperLead">An upcoming project focused on search and helping people find useful information. Its exact features are still being shaped.</p>
-      </div>
-      <article class="ai-helper-card">
-        <div class="ai-helper-icon" aria-hidden="true">⌕</div>
-        <div class="ai-helper-copy">
-          <div class="ai-helper-kicker" data-i18n="aiHelperKicker">FUNTHA NETWORK · UPCOMING PROJECT</div>
-          <h3 data-i18n="aiHelperCardTitle">Search-focused assistance</h3>
-          <p data-i18n="aiHelperCardText">AI Helper is being developed around search. We will share more about its capabilities and how it will work as the project takes shape.</p>
+    <section class="content-section" id="ai-helper">
+      <div class="section-kicker" data-ua="Розумний ігровий помічник" data-en="In-game intelligent assistant">Розумний ігровий помічник</div>
+      <div class="section-heading"><h2 data-ua="AI Helper — потрібна інформація поруч" data-en="AI Helper — the information you need, close at hand">AI Helper — потрібна інформація поруч</h2></div>
+      <p class="section-lead" data-ua="AI Helper задуманий як легкий помічник усередині гри. Він допомагатиме швидко знаходити правила, статті, процедури та довідкові матеріали вашого сервера, не змушуючи виходити з гри й шукати інформацію вручну." data-en="AI Helper is planned as a lightweight in-game assistant. It will help players quickly find server rules, articles, procedures and reference materials without leaving the game or searching through documents manually.">AI Helper задуманий як легкий помічник усередині гри. Він допомагатиме швидко знаходити правила, статті, процедури та довідкові матеріали вашого сервера, не змушуючи виходити з гри й шукати інформацію вручну.</p>
+      <div class="ai-overview">
+        <div>
+          <span class="ai-status" data-ua="У розробці · запланований функціонал" data-en="In development · planned functionality">У розробці · запланований функціонал</span>
+          <h3 data-ua="Пошук за змістом, а не лише за словами" data-en="Search by meaning, not just keywords">Пошук за змістом, а не лише за словами</h3>
+          <p data-ua="AI Helper планується як компактне вікно пошуку поверх гри, а не як великий окремий чат. Гравець зможе поставити запитання звичайною мовою або ввести номер статті. Помічник шукатиме відповідь у підключених матеріалах сервера та показуватиме картку з назвою, номером правила чи статті, коротким поясненням, рейтингом або зірками, штрафом і додатковими санкціями — наприклад, вилученням транспортного засобу, якщо це прямо зазначено в джерелі." data-en="AI Helper is planned as a compact search overlay inside the game, not as a large standalone chat. Players will be able to ask in natural language or enter an article number. The assistant will search connected server materials and show a card with the title, rule or article number, short explanation, rating or stars, fine and additional sanctions — for example, vehicle impound — when explicitly listed in the source.">Гравець зможе поставити запитання звичайною мовою або ввести номер статті. Помічник шукатиме відповідь у підключених матеріалах сервера та показуватиме результат у компактній картці: назву, номер правила чи статті, коротке пояснення, штраф або санкцію — якщо ці дані є в джерелі.</p>
+          <p data-ua="Картки результатів залишатимуться на екрані, доки користувач не очистить пошук. Це дасть змогу переглядати знайдену інформацію, не повторюючи запит." data-en="Search result cards will remain visible until the user clears the search, making it easy to review information without repeating the query.">Картки результатів залишатимуться на екрані, доки користувач не очистить пошук. Це дасть змогу переглядати знайдену інформацію, не повторюючи запит.</p>
         </div>
-        <span class="ai-helper-status" data-i18n="aiHelperStatus">IN DEVELOPMENT</span>
-      </article>
-    </section>
-
-    <section class="compat-section" id="compatibility">
-      <div class="page-width compat-layout">
-        <div class="compat-copy"><div class="eyebrow" data-i18n="compatEyebrow">BUILT FOR WINDOWS</div><h2 data-i18n="compatTitle">Ready for your GTA V setup.</h2><p data-i18n="compatLead">Binder is a Windows desktop app designed around GTA V Legacy, GTA V Enhanced and RAGE MP workflows.</p><div class="compat-note"><span>i</span><p data-i18n="compatNote">Binder manages profiles and input shortcuts. It does not install, patch or downgrade GTA V. Server support for each game edition should be confirmed with the server operator.</p></div></div>
-        <div class="compat-card">
-          <div class="compat-card-head"><span data-i18n="compatMatrix">COMPATIBILITY</span><span class="compat-online"><i></i><span data-i18n="compatStable">Supported targets</span></span></div>
-          <div class="compat-row"><div class="compat-logo">W</div><div><b>Windows 10 / 11</b><small data-i18n="compatWindows">64-bit desktop</small></div><span class="compat-check">✓</span></div>
-          <div class="compat-row"><div class="compat-logo gta-logo">V</div><div><b>GTA V Legacy</b><small>GTA5.exe</small></div><span class="compat-check">✓</span></div>
-          <div class="compat-row"><div class="compat-logo gta-logo">V+</div><div><b>GTA V Enhanced</b><small>GTA5_Enhanced.exe</small></div><span class="compat-check">✓</span></div>
-          <div class="compat-row"><div class="compat-logo rage-logo">R</div><div><b>RAGE MP</b><small data-i18n="compatRage">Client and session diagnostics</small></div><span class="compat-check">✓</span></div>
-          <div class="compat-footnote" data-i18n="compatFootnote">Game edition and server support may differ. Choose the matching profile in Binder.</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="download-section page-width" id="download">
-      <div class="download-panel">
-        <div class="download-copy"><div class="eyebrow" data-i18n="downloadEyebrow">GET THE OFFICIAL BUILD</div><h2 data-i18n="downloadTitle">Bring your setup together.</h2><p data-i18n="downloadLead">Download the official Windows installer. The latest version will appear here automatically.</p><div class="download-meta"><span class="release-pill"><i></i><span data-i18n="officialBadge">OFFICIAL</span></span><span data-i18n="windowsX64">Windows · x64</span><span class="meta-separator">·</span><span id="releaseVersion">—</span></div></div>
-        <div class="release-card">
-          <div class="release-card-top"><div class="release-logo"><img src="./assets/binder-logo.png" alt="Binder"></div><div><b>Binder</b><small id="releaseStatus" data-i18n="releaseLoading">Checking for the latest Binder version…</small></div><span class="release-signal" id="releaseSignal"></span></div>
-          <div class="release-version-row"><span data-i18n="latestVersion">LATEST VERSION</span><b id="releaseName">—</b></div>
-          <div class="release-date" id="releaseDate" data-i18n="releaseWaiting">The latest version information will appear here automatically.</div>
-          <div class="release-assets" aria-live="polite">
-            <div id="setupAssetStatus" class="asset-status" data-i18n="setupStatusLabel">Windows installer</div>
-            <div id="updateAssetStatus" class="asset-status" data-i18n="updateStatusLabel">In-app update package</div>
-            <div id="manifestAssetStatus" class="asset-status" data-i18n="manifestStatusLabel">Stable update channel</div>
+        <div class="ai-preview" aria-label="AI Helper example preview">
+          <div class="ai-preview-top"><span>AI HELPER</span><span data-ua="Приклад результату" data-en="Example result">Приклад результату</span></div>
+          <div class="ai-query" data-ua="Пошук: яка відповідальність за порушення правила?" data-en="Search: what is the penalty for breaking this rule?">Пошук: яка відповідальність за порушення правила?</div>
+          <div class="ai-result">
+            <strong data-ua="Стаття / правило — назва з бази сервера" data-en="Article / rule — title from the server knowledge base">Стаття / правило — назва з бази сервера</strong>
+            <p data-ua="Короткий витяг із відповідного пункту. Помічник покаже джерело, а не вигадуватиме відсутні умови." data-en="A short extract from the matching section. The assistant will show its source instead of inventing missing details.">Короткий витяг із відповідного пункту. Помічник покаже джерело, а не вигадуватиме відсутні умови.</p>
+            <div class="ai-result-meta"><span data-ua="Номер статті" data-en="Article number">Номер статті</span><span data-ua="Рейтинг / зірки" data-en="Rating / stars">Рейтинг / зірки</span><span data-ua="Штраф / додаткова санкція" data-en="Fine / additional sanction">Штраф / додаткова санкція</span><span data-ua="Джерело відповіді" data-en="Answer source">Джерело відповіді</span></div>
           </div>
-          <div class="release-integrity" aria-hidden="true" hidden style="display:none!important">
-            <div><span id="setupDigestLabel" data-i18n="setupDigestLabel">Installer SHA-256</span><code id="setupDigest">—</code><small id="setupSize">—</small></div>
-            <div><span id="updateDigestLabel" data-i18n="updateDigestLabel">Update package SHA-256</span><code id="updateDigest">—</code><small id="updateSize">—</small></div>
-          </div>
-          <p class="release-notes" id="releaseNotes" hidden></p>
-          <a class="button button-primary release-download disabled" id="downloadButton" href="#" aria-disabled="true"><span data-i18n="downloadInstaller">Download Windows installer</span><span class="button-arrow">↓</span></a>
-          <div class="release-actions">
-            <button class="release-refresh" id="refreshReleaseButton" type="button"><span data-i18n="refreshUpdateStatus">Refresh status</span></button>
-          </div>
-          <div class="release-error" id="releaseError" role="status" aria-live="polite"></div>
         </div>
       </div>
-      <p class="download-disclaimer" data-i18n="downloadDisclaimer">Use the website installer for a first installation or manual repair. For normal updates, use the update prompt inside Binder.</p>
-      <section class="install-guide" aria-labelledby="installGuideTitle">
-        <div class="install-guide-heading">
-          <div class="eyebrow" data-i18n="installEyebrow">FIRST INSTALLATION</div>
-          <h3 id="installGuideTitle" data-i18n="installTitle">Install Binder in three steps</h3>
-          <p data-i18n="installLead">The website provides the Setup installer. The separate Update package is used only by Binder.</p>
-        </div>
-        <ol class="install-step-list">
-          <li><span class="install-step-number">01</span><div><b data-i18n="installStep1Title">Download the Windows installer</b><small data-i18n="installStep1Text">Use the Download installer button above.</small></div></li>
-          <li><span class="install-step-number">02</span><div><b data-i18n="installStep2Title">Open the downloaded file</b><small data-i18n="installStep2Text">Run Binder-Windows-x64-Setup.exe.</small></div></li>
-          <li><span class="install-step-number">03</span><div><b data-i18n="installStep3Title">Complete setup</b><small data-i18n="installStep3Text">Follow the installer prompts, then launch Binder.</small></div></li>
-        </ol>
-        <p class="install-existing"><b data-i18n="installExistingTitle">Already have Binder?</b> <span data-i18n="installExistingText">Open Binder and use its built-in update prompt. Use the website installer only for a first installation or manual repair.</span></p>
-      </section>
+      <div class="section-heading" style="margin-top:28px"><h2 data-ua="Для кожної ролі на сервері" data-en="Designed for every server role">Для кожної ролі на сервері</h2></div>
+      <div class="audience-grid">
+        <article class="audience-card">
+          <div class="audience-icon">⚖</div>
+          <h3 data-ua="Адміністрація сервера" data-en="Server administration">Адміністрація сервера</h3>
+          <p data-ua="Швидкий доступ до правил сервера, регламентів і внутрішніх інструкцій, щоб адміністраторам було простіше перевіряти інформацію та відповідати на типові звернення." data-en="Quick access to server rules, regulations and internal guidance, helping staff verify information and respond to common player questions.">Швидкий доступ до правил сервера, регламентів і внутрішніх інструкцій, щоб адміністраторам було простіше перевіряти інформацію та відповідати на типові звернення.</p>
+          <ul><li data-ua="Пошук правил і санкцій" data-en="Search rules and sanctions">Пошук правил і санкцій</li><li data-ua="Підказки щодо процедур" data-en="Procedure references">Підказки щодо процедур</li><li data-ua="Посилання на джерело та пункт" data-en="Source and section references">Посилання на джерело та пункт</li></ul>
+        </article>
+        <article class="audience-card">
+          <div class="audience-icon">🏛</div>
+          <h3 data-ua="Державні організації" data-en="Government organizations">Державні організації</h3>
+          <p data-ua="Довідник для працівників державних фракцій: порядок дій, службові правила, законодавство, документи та типові рольові процедури — відповідно до матеріалів конкретного сервера." data-en="A reference for government faction members: procedures, service rules, legislation, documents and common roleplay workflows, based on the materials of the specific server.">Довідник для працівників державних фракцій: порядок дій, службові правила, законодавство, документи та типові рольові процедури — відповідно до матеріалів конкретного сервера.</p>
+          <ul><li data-ua="Закони, статті та штрафи" data-en="Laws, articles and fines">Закони, статті та штрафи</li><li data-ua="Службові інструкції" data-en="Service procedures">Службові інструкції</li><li data-ua="Порядок оформлення та взаємодії" data-en="Documentation and interaction procedures">Порядок оформлення та взаємодії</li></ul>
+        </article>
+        <article class="audience-card">
+          <div class="audience-icon">♜</div>
+          <h3 data-ua="Неофіційні організації" data-en="Unofficial organizations">Неофіційні організації</h3>
+          <p data-ua="Окремий довідник для кримінальних та інших неофіційних угруповань: внутрішні правила, ієрархія, організаційні процеси й дозволені сервером рольові сценарії." data-en="A dedicated reference for criminal and other unofficial groups: internal rules, hierarchy, organization procedures and roleplay scenarios permitted by the server.">Окремий довідник для кримінальних та інших неофіційних угруповань: внутрішні правила, ієрархія, організаційні процеси й дозволені сервером рольові сценарії.</p>
+          <ul><li data-ua="Правила організації та ранги" data-en="Organization rules and ranks">Правила організації та ранги</li><li data-ua="Внутрішні процедури" data-en="Internal procedures">Внутрішні процедури</li><li data-ua="Пошук потрібних пунктів" data-en="Find relevant sections">Пошук потрібних пунктів</li></ul>
+        </article>
+        <article class="audience-card">
+          <div class="audience-icon">🎮</div>
+          <h3 data-ua="Звичайні гравці" data-en="Everyday players">Звичайні гравці</h3>
+          <p data-ua="Допомога з повсякденними питаннями: як працюють ігрові системи, де знайти потрібну команду, які правила діють і що означає конкретна стаття чи штраф." data-en="Help with everyday questions: how game systems work, where to find a command, which rules apply and what a particular article or fine means.">Допомога з повсякденними питаннями: як працюють ігрові системи, де знайти потрібну команду, які правила діють і що означає конкретна стаття чи штраф.</p>
+          <ul><li data-ua="Команди та механіки сервера" data-en="Server commands and mechanics">Команди та механіки сервера</li><li data-ua="Правила, штрафи та довідка" data-en="Rules, fines and help">Правила, штрафи та довідка</li><li data-ua="Швидкі відповіді під час гри" data-en="Quick answers while playing">Швидкі відповіді під час гри</li></ul>
+        </article>
+      </div>
+      <div class="ai-principles">
+        <div class="principle"><strong data-ua="Відповіді з джерел" data-en="Source-based answers">Відповіді з джерел</strong><span data-ua="Результат має містити посилання на правило, статтю або документ, якщо джерело доступне." data-en="Results should point to the rule, article or document whenever the source is available.">Результат має містити посилання на правило, статтю або документ, якщо джерело доступне.</span></div>
+        <div class="principle"><strong data-ua="Різні рівні доступу" data-en="Role-based access">Різні рівні доступу</strong><span data-ua="Матеріали адміністрації та внутрішні документи не повинні відкриватися звичайним гравцям без дозволу." data-en="Administrative materials and internal documents must not be exposed to ordinary players without permission.">Матеріали адміністрації та внутрішні документи не повинні відкриватися звичайним гравцям без дозволу.</span></div>
+        <div class="principle"><strong data-ua="Без вигаданих правил" data-en="No invented rules">Без вигаданих правил</strong><span data-ua="Якщо потрібної інформації немає в підключеній базі, помічник має повідомити про це, а не вигадувати відповідь." data-en="If the connected knowledge base has no answer, the assistant should say so instead of making one up.">Якщо потрібної інформації немає в підключеній базі, помічник має повідомити про це, а не вигадувати відповідь.</span></div>
+      </div>
     </section>
 
-    <section class="section faq-section page-width" id="faq">
-      <div class="section-heading"><div><div class="eyebrow" data-i18n="faqEyebrow">GOOD TO KNOW</div><h2 data-i18n="faqTitle">Questions, answered.</h2></div><p data-i18n="faqLead">A few things to know before installing Binder.</p></div>
+    <section class="content-section" id="about">
+      <div class="section-kicker" data-ua="Єдина екосистема" data-en="One ecosystem">Єдина екосистема</div>
+      <div class="section-heading"><h2 data-ua="Що таке FUNTHA Network" data-en="What is FUNTHA Network">Що таке FUNTHA Network</h2></div>
+      <p class="section-lead" data-ua="FUNTHA Network — центральна платформа, яка об’єднує окремі програми та інструменти для ігрової спільноти. Кожен проєкт має власне призначення, а Launcher допомагає знаходити й запускати доступні продукти з одного місця." data-en="FUNTHA Network is a central platform bringing together separate applications and tools for the gaming community. Each project has its own purpose, while the Launcher helps users discover and access available products from one place.">FUNTHA Network — центральна платформа, яка об’єднує окремі програми та інструменти для ігрової спільноти. Кожен проєкт має власне призначення, а Launcher допомагає знаходити й запускати доступні продукти з одного місця.</p>
+      <div class="platform-grid">
+        <article class="platform-card"><h3 data-ua="Єдиний центр проєктів" data-en="One project hub">Єдиний центр проєктів</h3><p data-ua="Огляд проєктів FUNTHA, їхнього статусу, доступності та призначення без необхідності шукати кожен продукт окремо." data-en="An overview of FUNTHA projects, their status, availability and purpose without having to search for each product separately.">Огляд проєктів FUNTHA, їхнього статусу, доступності та призначення без необхідності шукати кожен продукт окремо.</p></article>
+        <article class="platform-card"><h3 data-ua="Окремі продукти — спільна платформа" data-en="Separate products, one platform">Окремі продукти — спільна платформа</h3><p data-ua="Launcher, BinderGTAV та AI Helper залишаються окремими компонентами. Binder завантажується через Launcher як самостійний модуль, а не вбудовується в його інсталятор." data-en="Launcher, BinderGTAV and AI Helper remain separate components. Binder is loaded through the Launcher as an independent module, not bundled into its installer.">Launcher, BinderGTAV та AI Helper залишаються окремими компонентами. Binder завантажується через Launcher як самостійний модуль, а не вбудовується в його інсталятор.</p></article>
+        <article class="platform-card"><h3 data-ua="Розвиток і нові можливості" data-en="Growing with new possibilities">Розвиток і нові можливості</h3><p data-ua="Платформа розвиватиметься разом із проєктами. На сайті відображатиметься актуальний стан продуктів без обіцянок функцій, які ще не готові." data-en="The platform will grow alongside its projects. The website will show the real status of products without promising features that are not ready yet.">Платформа розвиватиметься разом із проєктами. На сайті відображатиметься актуальний стан продуктів без обіцянок функцій, які ще не готові.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section" id="downloads">
+      <div class="section-kicker" data-ua="Офіційне завантаження" data-en="Official download">Офіційне завантаження</div>
+      <div class="section-heading"><h2 data-ua="Завантажити FUNTHA Launcher" data-en="Download FUNTHA Launcher">Завантажити FUNTHA Launcher</h2></div>
+      <p class="section-lead" data-ua="Отримуй актуальний інсталятор безпосередньо з офіційного релізу FUNTHA. Кнопка завантажує файл, а не відкриває сторінку GitHub. BinderGTAV залишається окремим модулем, який встановлюється через Launcher." data-en="Get the current installer directly from the official FUNTHA release. The button downloads the file instead of opening GitHub. BinderGTAV remains a separate module installed through the Launcher.">Отримуй актуальний інсталятор безпосередньо з офіційного релізу FUNTHA. Кнопка завантажує файл, а не відкриває сторінку GitHub. BinderGTAV залишається окремим модулем, який встановлюється через Launcher.</p>
+      <div class="download-panel" id="launcherDownloadPanel" aria-live="polite">
+        <div class="download-app-mark"><img src="./assets/launcher-icon.png" alt="FUNTHA Network Launcher" width="92" height="92"></div>
+        <div class="download-copy">
+          <div class="download-heading-row">
+            <span class="download-status is-loading" id="launcherReleaseStatus" role="status">Перевіряємо офіційний реліз…</span>
+            <span class="download-version" id="launcherReleaseVersion">—</span>
+          </div>
+          <h3>FUNTHA Network Launcher</h3>
+          <p id="launcherReleaseDescription" data-ua="Перевіряємо наявність останнього стабільного інсталятора для Windows x64." data-en="Checking for the latest stable Windows x64 installer.">Перевіряємо наявність останнього стабільного інсталятора для Windows x64.</p>
+          <div class="download-meta" id="launcherReleaseMeta" hidden>
+            <span id="launcherReleaseDate"></span>
+            <span class="download-meta-separator">•</span>
+            <span id="launcherReleaseSize"></span>
+          </div>
+          <div class="download-asset-name" id="launcherAssetName" hidden></div>
+        </div>
+        <div class="download-actions">
+          <a class="download-button is-disabled" id="launcherDownloadButton" href="#" aria-disabled="true" tabindex="-1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
+            <span id="launcherDownloadButtonText" data-ua="Ще недоступно" data-en="Not available yet">Ще недоступно</span>
+          </a>
+          <button class="download-retry" id="launcherReleaseRetry" type="button" data-ua="Перевірити ще раз" data-en="Check again">Перевірити ще раз</button>
+          <span class="download-direct-note" data-ua="Офіційне джерело · Windows x64 · пряме завантаження" data-en="Official source · Windows x64 · direct download">Офіційне джерело · Windows x64 · пряме завантаження</span>
+        </div>
+      </div>
+      <p class="download-footnote" data-ua="Завантаження стане доступним після публікації інсталятора у FUNTHA/Launcher Releases. Якщо релізу ще немає або в ньому немає інсталятора Setup для Windows, кнопка залишатиметься вимкненою." data-en="The download will become available once an installer is published in FUNTHA/Launcher Releases. If no release exists yet, or it does not contain a Windows Setup installer, the button will remain disabled.">Завантаження стане доступним після публікації інсталятора у FUNTHA/Launcher Releases. Якщо релізу ще немає або в ньому немає інсталятора Setup для Windows, кнопка залишатиметься вимкненою.</p>
+    </section>
+
+    <section class="bottom-row" id="benefits">
+      <div class="benefits">
+        <div class="benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2 20 5v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/><path d="m8 12 2.5 2.5L16 9"/></svg><span data-ua="Безпечно<br>і надійно" data-en="Safe<br>and reliable">Безпечно<br>і надійно</span></div>
+        <div class="benefit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 1 4 13h6l-1 10 11-14h-7z"/></svg><span data-ua="Швидко<br>та зручно" data-en="Fast<br>and convenient">Швидко<br>та зручно</span></div>
+        <div class="benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 3.1-.2-.1a1.7 1.7 0 0 0-1.8.5l-.1.1h-3.6l-.1-.2a1.7 1.7 0 0 0-1.8-.5l-.2.1-1.8-3.1.1-.1a1.7 1.7 0 0 0 .3-1.9l-.1-.2-3.1-1.8V9.4l.2-.1a1.7 1.7 0 0 0 .5-1.8l-.1-.2 3.1-1.8.1.1a1.7 1.7 0 0 0 1.9.3l.2-.1h3.6l.1.2a1.7 1.7 0 0 0 1.8.5l.2-.1 1.8 3.1-.1.1a1.7 1.7 0 0 0-.3 1.9l.1.2 3.1 1.8v3.6z"/></svg><span data-ua="Єдина<br>екосистема" data-en="One<br>ecosystem">Єдина<br>екосистема</span></div>
+        <div class="benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="12" width="4" height="7" rx="1.5"/><rect x="17" y="12" width="4" height="7" rx="1.5"/><path d="M17 19c-1 2-3 2-5 2"/></svg><span data-ua="Підтримка<br>користувачів" data-en="User<br>support">Підтримка<br>користувачів</span></div>
+      </div>
+      <div class="community" id="community">
+        <div class="community-icon">♔</div>
+        <div class="community-copy"><strong data-ua="Стань частиною FUNTHA Network!" data-en="Become part of FUNTHA Network!">Стань частиною FUNTHA Network!</strong><span data-ua="Відкривай нові можливості разом із нами." data-en="Discover new possibilities with us.">Відкривай нові можливості разом із нами.</span></div>
+        <a class="community-link" href="#faq"><span data-ua="Дізнатися більше" data-en="Learn more">Дізнатися більше</span> →</a>
+      </div>
+    </section>
+
+    <section class="content-section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="faq-heading-wrap">
+        <div class="section-kicker" data-ua="FAQ · ДОПОМОГА ТА ВІДПОВІДІ" data-en="FAQ · HELP AND ANSWERS">FAQ · ДОПОМОГА ТА ВІДПОВІДІ</div>
+        <div class="section-heading"><h2 id="faq-title" data-ua="Поширені запитання" data-en="Frequently asked questions">Поширені запитання</h2></div>
+        <p class="faq-intro" data-ua="Коротко про Launcher, BinderGTAV, AI Helper та можливості FUNTHA Network." data-en="Quick answers about Launcher, BinderGTAV, AI Helper and the FUNTHA Network platform.">Коротко про Launcher, BinderGTAV, AI Helper та можливості FUNTHA Network.</p>
+      </div>
       <div class="faq-list">
-        <details class="faq-item"><summary data-i18n="faqQ1">What is Binder?</summary><p data-i18n="faqA1">Binder is a Windows desktop profile and hotkey manager for GTA V Legacy, GTA V Enhanced and RAGE MP. It helps organise saved text commands by project and game edition.</p></details>
-        <details class="faq-item"><summary data-i18n="faqQ2">Does Binder modify GTA V files?</summary><p data-i18n="faqA2">No. Binder does not install, patch or downgrade GTA V. It manages local profiles and sends configured text only when the matching GTA V edition is the active foreground window.</p></details>
-        <details class="faq-item"><summary data-i18n="faqQ3">Can I use the same profile for Legacy and Enhanced?</summary><p data-i18n="faqA3">Binder keeps separate profile targets for GTA V Legacy and Enhanced. Select the matching edition and project so that binds are not mixed between profiles.</p></details>
-        <details class="faq-item"><summary data-i18n="faqQ4">Will my profiles be deleted when Binder updates?</summary><p data-i18n="faqA4">The current release keeps the existing application identifier and profile storage location. Still, export a .binder backup before installing any update.</p></details>
-        <details class="faq-item"><summary data-i18n="faqQ5">How will automatic updates work?</summary><p data-i18n="faqA5">The website downloads Setup for first installation or manual repair. Binder uses a separate verified Update package for in-app updates, then asks before applying it.</p></details>
+        <details class="faq-item" open>
+          <summary data-ua="Чи є BinderGTAV частиною Launcher?" data-en="Is BinderGTAV part of the Launcher?">Чи є BinderGTAV частиною Launcher?</summary>
+          <p data-ua="Ні. BinderGTAV — окремий модуль. Launcher відповідає за платформу та завантаження модуля, але Binder не вбудовується в інсталятор Launcher." data-en="No. BinderGTAV is a separate module. The Launcher provides the platform and module download, but Binder is not bundled into the Launcher installer.">Ні. BinderGTAV — окремий модуль. Launcher відповідає за платформу та завантаження модуля, але Binder не вбудовується в інсталятор Launcher.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-ua="З якими версіями GTA V працює BinderGTAV?" data-en="Which GTA V versions does BinderGTAV support?">З якими версіями GTA V працює BinderGTAV?</summary>
+          <p data-ua="Цільова підтримка охоплює GTA V Legacy, GTA V Enhanced та RAGE MP. Сумісність конкретної версії залежить від відповідного релізу BinderGTAV." data-en="The intended support covers GTA V Legacy, GTA V Enhanced and RAGE MP. Compatibility with a specific build depends on the corresponding BinderGTAV release.">Цільова підтримка охоплює GTA V Legacy, GTA V Enhanced та RAGE MP. Сумісність конкретної версії залежить від відповідного релізу BinderGTAV.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-ua="Коли буде доступний AI Helper?" data-en="When will AI Helper be available?">Коли буде доступний AI Helper?</summary>
+          <p data-ua="AI Helper перебуває в розробці. Опис на цій сторінці показує запланований напрямок і не означає, що всі перелічені функції вже доступні." data-en="AI Helper is in development. This page describes the planned direction and does not mean that all listed features are already available.">AI Helper перебуває в розробці. Опис на цій сторінці показує запланований напрямок і не означає, що всі перелічені функції вже доступні.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-ua="Чи можна перемикати мову та тему?" data-en="Can I change the language and theme?">Чи можна перемикати мову та тему?</summary>
+          <p data-ua="Так. Сайт підтримує українську та англійську мови, а також темну й світлу теми. Вибір зберігається у браузері." data-en="Yes. The website supports Ukrainian and English, as well as dark and light themes. Your choices are saved in the browser.">Так. Сайт підтримує українську та англійську мови, а також темну й світлу теми. Вибір зберігається у браузері.</p>
+        </details>
+      </div>
+      <div class="faq-bottom-note">
+        <span class="faq-note-mark" aria-hidden="true">?</span>
+        <span data-ua="Не знайшов потрібної відповіді? Слідкуй за оновленнями FUNTHA Network та новинами наших проєктів." data-en="Could not find the answer you need? Follow FUNTHA Network and our project announcements.">Не знайшов потрібної відповіді? Слідкуй за оновленнями FUNTHA Network та новинами наших проєктів.</span>
       </div>
     </section>
+
+
+
   </main>
 
-  <footer class="footer">
-    <div class="page-width footer-inner"><a class="brand brand-funtha footer-brand" href="#home" aria-label="FUNTHA Network"><img src="./funtha-wordmark.png" alt="FUNTHA Network"></a><p data-i18n="footerLine">BinderGTAV is part of FUNTHA Network. Use responsibly and follow your server's rules.</p><div class="footer-links"><a href="#ai-helper" data-i18n="footerAIHelper">AI Helper</a><a href="#faq" data-i18n="footerFaq">FAQ</a></div></div>
-    <div class="page-width footer-bottom"><span>© <span id="year"></span> FUNTHA Network</span><span data-i18n="footerVersion">BinderGTAV · Windows x64</span></div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left"><strong>FUNTHA Network © 2026</strong><span class="footer-divider"></span><span data-ua="Об’єднуємо ігрові можливості" data-en="Bringing gaming possibilities together">Об’єднуємо ігрові можливості</span></div>
+      <div class="socials" aria-label="Соціальні мережі"><a href="#" aria-label="Discord">D</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Telegram">➤</a></div>
+    </div>
   </footer>
 
-  <div class="language-overlay" id="languageOverlay" hidden>
-    <div class="language-dialog" role="dialog" aria-modal="true" aria-labelledby="languageTitle">
-      <div class="language-brand language-brand-funtha"><img src="./funtha-wordmark.png" alt="FUNTHA Network"></div>
-      <div class="language-kicker">WELCOME / ВІТАЄМО</div>
-      <h2 id="languageTitle">Choose your language<br><span>Оберіть мову</span></h2>
-      <p class="language-description" data-i18n="languageDescription">Choose the language used across this website. You can change it at any time.</p>
-      <p class="language-privacy" data-i18n="languagePrivacy">The suggested language is based on your country from your public IP address. Exact location is not requested.</p>
-      <div class="language-options">
-        <button class="language-option" type="button" data-language="uk"><span class="language-flag">UA</span><span><b>Українська</b><small id="ukHint">Мова сайту</small></span><span class="language-arrow">↗</span></button>
-        <button class="language-option" type="button" data-language="en"><span class="language-flag flag-en">EN</span><span><b>English</b><small id="enHint">Website language</small></span><span class="language-arrow">↗</span></button>
-      </div>
-      <div class="language-footer"><span class="language-lock">◇</span><span data-i18n="languageSaved">YOUR CHOICE IS SAVED ON THIS DEVICE</span></div>
-    </div>
-  </div>
 </body>
 </html>

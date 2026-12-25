@@ -1,58 +1,56 @@
-# FUNTHA Network — BinderGTAV project website
+# FUNTHA Network website replacement
 
-Bilingual static GitHub Pages site for BinderGTAV, a FUNTHA Network project. The page also introduces AI Helper as an upcoming search-focused project. Publish this archive directly to the repository root (`main` → `/(root)`).
+This package converts the existing `funtha/Funtha_Network` GitHub Pages site from a Binder-first landing page into the approved FUNTHA Network platform homepage.
 
-## Files
+## Files to replace
 
-Upload the contents of this folder directly to the website repository root (`main` → `/(root)`). The active page uses root-level `index.html`, `site.css`, `site.js`, `site-config.js`, the FUNTHA logo files and the three generated artwork files. The `assets/` folder contains the Binder app logo used in the page preview.
+Copy the package contents into the **root** of `funtha/Funtha_Network` on the `main` branch and overwrite matching files:
+
+- `index.html` — new FUNTHA Network homepage, navigation, project descriptions, FAQ, SEO metadata.
+- `site.css` — approved dark/light responsive visual design.
+- `site.js` — Ukrainian/English switching, saved theme, mobile navigation, smooth scrolling, navigation highlight, Launcher release lookup and direct download.
+- `site-config.js` — points the Launcher download card to `funtha/Launcher` releases.
+- `scripts/verify-site.mjs` — site-specific validation script for this new page.
+- `README.md` — updated deployment and release instructions.
+- `assets/brand-header-dark.png` and `assets/brand-header-light.png` — correct F + FUNTHA NETWORK logo for dark/light themes.
+- `assets/launcher-icon.png` — Launcher application icon.
+- `assets/binder-icon.png` — BinderGTAV icon.
+- `assets/ai-helper-icon.png` — AI Helper icon.
+
+The package adds those five files under `assets/`; it does not delete or overwrite the existing `assets/binder-logo.png`.
+
+## Keep these existing files unchanged
+
+Do not delete or replace `.nojekyll`, `robots.txt`, `sitemap.xml`, `google46d3762925551069.html`, `funtha-mark.png`, `funtha-wordmark.png`, `funtha-wordmark.svg`, `updates/stable.json`, `.github/workflows/publish-update-manifest.yml`, or `scripts/generate-update-manifest.mjs` as part of this website visual replacement. The existing Binder update-channel resources are separate from the Launcher website download card.
+
+Existing other documentation files may remain in the repository.
+
+## Launcher download behaviour
+
+The download card reads the latest stable release from:
+
+`https://api.github.com/repos/funtha/Launcher/releases/latest`
+
+It searches the release assets for one unambiguous uploaded Windows installer whose filename contains `setup`, `installer`, or `install` and ends in `.exe` or `.msi`. The selected installer must also have a positive file size and a GitHub asset `digest` in `sha256:<64 lowercase hex characters>` format. If there are multiple installer candidates, it selects one only when there is a single clearly named x64/Win64/Windows-64/AMD64 candidate. Otherwise the button stays disabled.
+
+When an installer passes the release metadata checks, the button points directly to the asset's official `browser_download_url` under `https://github.com/funtha/Launcher/releases/download/...`; it does **not** open the GitHub release page. The page requires GitHub to publish the asset size and SHA-256 digest before enabling the link; the browser does not re-hash the downloaded EXE itself. A draft, prerelease, missing release, missing installer, ambiguous installer, or source/API error leaves the download unavailable and displays an appropriate status.
+
+Recommended release asset name:
+
+`FUNTHA-Network-Setup-x64.exe`
+
+The release must be published (not draft/prerelease). The repository currently has no published stable release, so the download card will correctly show that the installer is not yet available until the first installer asset is published.
+
+## Local verification
+
+From the repository root run:
+
+```bash
+node scripts/verify-site.mjs
+```
+
+Then open `index.html` locally. Release discovery requires an internet connection and the public `funtha/Launcher` repository.
 
 ## GitHub Pages
 
-Open repository **Settings → Pages** and select **Deploy from a branch → main → /(root)**.
-
-## FUNTHA Network projects
-
-- BinderGTAV releases remain configured through `funtha/BinderGTAV`.
-- The upcoming AI Helper code repository is planned as `funtha/Helper`; the website introduces the project without linking to a repository that is not yet ready.
-
-## Release assets and update flow
-
-The site reads the latest public, non-draft, non-prerelease GitHub Release from `funtha/BinderGTAV`. Each stable release must use a unique SemVer tag such as `v3.0.6`, matching the technical app version, and include BOTH exact assets:
-
-- `Binder-Windows-x64-Setup.exe` — linked by the website for first installation and deliberate manual repair/reinstall.
-- `Binder-Windows-x64-Update.exe` — consumed by the installed Binder app for in-app updates. The website does not launch or link this package.
-
-The website checks that both files are present and shows their availability separately. If Setup is missing, the download button stays unavailable. If Update is missing, the Setup download remains available but the page warns that in-app updates are not ready for that release.
-
-Inside Binder, the app checks the same GitHub Releases repository, downloads the exact Update asset, verifies its SHA-256 digest and embedded version, and waits for the user to choose **Apply update**. Routine in-app updates must not run `Setup.exe`. The updater package is applied by the app's helper process; user data is kept separately from the application executable.
-
-After publishing a new release, the website refreshes its release information automatically (up to the five-minute cache interval). No website redeploy is required for every app version.
-
-## Local preview
-
-Open `index.html` in a browser. GitHub release information requires an internet connection and a public repository.
-
-## Stable update channel (manifest-first)
-
-The website now reads `updates/stable.json` as the stable channel manifest and cross-checks it against the GitHub `releases/latest` API response before enabling the Setup download. It verifies the release tag, exact asset names, SHA-256 digests, file sizes, and release download URLs. If any item disagrees, the download button is disabled rather than silently serving an inconsistent package.
-
-The `RELEASE-MANIFEST.json` asset is required alongside both EXEs. `.github/workflows/publish-update-manifest.yml` regenerates `updates/stable.json` after a stable GitHub Release is published. The workflow refuses drafts, prereleases, missing assets, missing sizes, or missing SHA-256 digests. It also supports a manual run from **Actions → Publish Binder stable update channel → Run workflow**.
-
-The public channel URL for the desktop app is:
-
-`https://funtha.github.io/Funtha_Network/updates/stable.json`
-
-For a release, attach these exact assets:
-
-- `Binder-Windows-x64-Setup.exe`
-- `Binder-Windows-x64-Update.exe`
-- `RELEASE-MANIFEST.json`
-
-The generated website manifest includes version, release URL, download URLs, sizes, and SHA-256 hashes. The page displays the two executable hashes and only enables the installer download when the website manifest and GitHub API metadata agree.
-
-### First deployment
-
-1. Upload the full archive contents to the root of `funtha/Funtha_Network`, including `.github/`, `updates/`, `scripts/`, `robots.txt`, and `sitemap.xml`.
-2. Confirm GitHub Pages is set to `main` → `/(root)`.
-3. Open **Settings → Actions → General** and ensure the workflow is allowed to write repository contents (the workflow requests `contents: write`).
-4. Run the workflow manually once to sync the current stable release into `updates/stable.json`.
+Keep GitHub Pages configured as **Deploy from a branch → main → /(root)**. This package does not change repository settings or publish anything by itself.
